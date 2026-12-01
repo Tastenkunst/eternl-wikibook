@@ -85,14 +85,16 @@ Manage the list of websites and dApps that are allowed to connect to this Eternl
 
 ## Export Data
 
-Create a comprehensive encrypted backup file of all your wallets, custom settings, and app preferences stored on this device.
+Create an encrypted backup file containing your selected wallets and app data.
 
 **Important:**
-* The export file contains **encrypted private keys**. Treat it with the same level of care as your **seed phrase**.
+* Backups that include software wallets contain **encrypted private keys**. Store the file securely and do not share it.
+
+For instructions, see [Wallet Backups and Restoration](/using-eternl/wallet-backups.md#back-up-your-wallets-and-app-data).
 
 ## Import Data
 
-Restore all your wallets, custom settings, and app preferences from a previously exported backup file (`.json`).
+Restore wallets and app data from a previously exported backup file (`.json`). See [Wallet Backups and Restoration](/using-eternl/wallet-backups.md#restore-a-backup).
 
 ## Transactions
 

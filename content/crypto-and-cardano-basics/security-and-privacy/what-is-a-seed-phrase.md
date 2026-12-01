@@ -11,6 +11,8 @@ It is a series of words that can be used to recover access to a wallet using com
 
 Some wallets also use an additional passphrase. In that case, the seed phrase alone will not restore the same wallet; the same passphrase is needed as well.
 
+Wallets can use different methods to derive keys from a seed phrase, even without a passphrase. To restore the same wallet, use compatible wallet software or a compatible hardware wallet.
+
 12 - a 12 word Shelley wallet
 
 15  - e.g. a Yoroi Shelley wallet

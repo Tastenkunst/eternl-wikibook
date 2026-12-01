@@ -51,3 +51,5 @@ Your spending password is used to authorize actions in Eternl (if you don't use 
 :::warning
 For larger holdings, consider using a hardware wallet. It keeps your private keys on a separate device and provides additional protection compared with a software wallet. You still need to keep its seed phrase secure.
 :::
+
+To back up your wallets and settings, see [Wallet Backups and Restoration](/using-eternl/wallet-backups.md).

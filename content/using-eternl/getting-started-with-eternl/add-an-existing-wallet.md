@@ -2,6 +2,8 @@
 
 You can add an existing wallet to Eternl using its seed phrase or connect a hardware wallet.
 
+To import an Eternl backup file, see [Wallet Backups and Restoration](/using-eternl/wallet-backups.md#restore-a-backup).
+
 If this is your first time using Eternl, complete the [initial setup](/using-eternl/getting-started-with-eternl/set-up-eternl-and-create-a-wallet.md#set-up-eternl) first. After setup, Eternl opens the wallet selection screen.
 
 ## Restore a Wallet With a Seed Phrase

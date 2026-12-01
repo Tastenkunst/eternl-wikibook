@@ -35,10 +35,12 @@ Choose a visual identifier for the wallet to make it easier to recognize at a gl
 
 ## Export Wallet
 
-Export your wallet as an encrypted JSON file for use in another Eternl instance:
+Export your wallet as a JSON file for use in another Eternl instance:
 
-* The export contains encrypted wallet data.
+* Software wallet exports contain encrypted private keys. You can also protect the entire file with a password.
 * It can be imported into other Eternl browsers or devices.
+
+For instructions, see [Wallet Backups and Restoration](/using-eternl/wallet-backups.md#back-up-a-single-wallet).
 
 :::warning
 This file is sensitive and should be stored securely. It does **not** replace a proper recovery phrase backup. 

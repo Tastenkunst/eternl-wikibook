@@ -40,6 +40,7 @@
       * [App Utilities](using-eternl/settings/app-utilities.md)::/assets/hugeicons/IconUtilities.svg
       * [Developer Settings](using-eternl/settings/developer-settings.md)::/assets/icons/TestTube03.svg
     * [Manage Accounts](using-eternl/manage-accounts.md)::/assets/hugeicons/IconUser.svg
+    * [Wallet Backups and Restoration](using-eternl/wallet-backups.md)::/assets/icons/FileDownload.svg
     * [Staking](using-eternl/staking/README.md)::/assets/icons/StakingOutline.svg
       * [Staking in Eternl](using-eternl/staking/staking-in-eternl.md)
       * [Staking Mechanics](using-eternl/staking/staking-mechanics.md)
