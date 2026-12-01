@@ -44,9 +44,29 @@ Your spending password is used to authorize actions in Eternl (if you don't use 
 1. Select **New Wallet**. If you have already closed the wallet selection screen, click **Add wallet** at the bottom of the wallet list first.
 2. Click **Show recovery phrase** and write down all words in the displayed order. Keep it in a secure, offline location.
 3. Confirm the seed phrase by selecting the requested words.
-4. Choose how many accounts to create. One account is selected by default, and you can add more accounts later.
+4. Choose how many accounts to create initially and click **Next**. One account is selected by default, and you can add more accounts later.
 5. Enter a name for your wallet.
 6. Set a strong spending password and click **Create**.
+
+[[carousel title="Create a New Wallet" steps=true start=1]]
+### Click "New Wallet"
+![Create a New Wallet - Step 1](/assets/pictures/create-new-wallet-0.jpg)
+
+### Click "Show recovery phrase" & write down the Seed phrase. Keep it offline and secure!
+![Create a New Wallet - Step 2](/assets/pictures/create-new-wallet-1.jpg)
+
+### Confirm the seed phrase by selecting the requested words
+![Create a New Wallet - Step 3](/assets/pictures/create-new-wallet-2.jpg)
+
+### Choose how many accounts to create initially
+![Create a New Wallet - Step 4](/assets/pictures/create-new-wallet-3.jpg)
+
+### Enter a name for your wallet
+![Create a New Wallet - Step 5](/assets/pictures/create-new-wallet-4.jpg)
+
+### Set a strong spending password and click "Create"
+![Create a New Wallet - Step 6](/assets/pictures/create-new-wallet-5.jpg)
+[[/carousel]]
 
 :::warning
 For larger holdings, consider using a hardware wallet. It keeps your private keys on a separate device and provides additional protection compared with a software wallet. You still need to keep its seed phrase secure.
