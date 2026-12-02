@@ -45,7 +45,7 @@ Your spending password is used to authorize actions in Eternl (if you don't use 
 2. Click **Show recovery phrase** and write down all words in the displayed order. Keep it in a secure, offline location.
 3. Confirm the seed phrase by selecting the requested words.
 4. Choose how many accounts to create initially and click **Next**. One account is selected by default, and you can add more accounts later.
-5. Enter a name for your wallet.
+5. Enter a name for your wallet and click **Next**.
 6. Set a strong spending password and click **Create**.
 
 [[carousel title="Create a New Wallet" steps=true start=1]]
@@ -61,7 +61,7 @@ Your spending password is used to authorize actions in Eternl (if you don't use 
 ### Choose how many accounts to create initially
 ![Create a New Wallet - Step 4](/assets/pictures/create-new-wallet-3.jpg)
 
-### Enter a name for your wallet
+### Enter a name for your wallet and click "Next"
 ![Create a New Wallet - Step 5](/assets/pictures/create-new-wallet-4.jpg)
 
 ### Set a strong spending password and click "Create"

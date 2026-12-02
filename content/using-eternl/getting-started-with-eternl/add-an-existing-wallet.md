@@ -14,11 +14,35 @@ Only enter your seed phrase in an Eternl app or website you trust. Never share i
 
 1. If the wallet selection screen is not already open, click **Add wallet** at the bottom of the wallet list.
 2. Select **Enter a Seed-phrase**.
-3. Choose the number of words in your seed phrase.
+3. Choose the type of your seed phrase.
 4. Enter the words in the correct order and click **Next**.
-5. Automatic account discovery is enabled by default. To specify the number of accounts instead, turn it off and choose a number.
-6. Enter a name for the wallet.
-7. Set a strong spending password and follow the instructions to complete the restoration.
+5. Automatic account discovery is enabled by default and searches for accounts with a staked balance. To select the number of accounts manually instead, turn it off and choose a number. Then click **Next**.
+6. Enter a name for your wallet and click **Next**.
+7. Set a strong spending password and click **Next**.
+
+[[carousel title="Restore a Wallet With a Seed Phrase" steps=true start=1]]
+### Click "Add Wallet" at the bottom of the wallet list
+![Restore a Wallet With a Seed Phrase - Step 1](/assets/pictures/add_existing_wallet-with_seedphrase-0.jpg)
+
+### Select "Enter a Seed-phrase"
+![Restore a Wallet With a Seed Phrase - Step 2](/assets/pictures/add_existing_wallet-with_seedphrase-1.jpg)
+
+### Choose the type of your seed phrase
+![Restore a Wallet With a Seed Phrase - Step 3](/assets/pictures/add_existing_wallet-with_seedphrase-2.jpg)
+
+### Enter the words in the correct order and click "Next"
+![Restore a Wallet With a Seed Phrase - Step 4](/assets/pictures/add_existing_wallet-with_seedphrase-3.jpg)
+
+### Use automatic account discovery or select the number of accounts manually. Click “Next”.
+![Restore a Wallet With a Seed Phrase - Step 5](/assets/pictures/add_existing_wallet-with_seedphrase-4.jpg)
+
+### Enter a name for your wallet and click "Next"
+![Restore a Wallet With a Seed Phrase - Step 6](/assets/pictures/add_existing_wallet-with_seedphrase-5.jpg)
+
+### Set a strong spending password and click "Next"
+![Restore a Wallet With a Seed Phrase - Step 7](/assets/pictures/add_existing_wallet-with_seedphrase-6.jpg)
+
+[[/carousel]]
 
 The spending password you set here is used in this Eternl instance. It does not have to be the password used in another wallet app.
 
