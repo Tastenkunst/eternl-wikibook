@@ -6,7 +6,7 @@ To import an Eternl backup file, see [Wallet Backups and Restoration](/using-ete
 
 If this is your first time using Eternl, complete the [initial setup](/using-eternl/getting-started-with-eternl/set-up-eternl-and-create-a-wallet.md#set-up-eternl) first. After setup, Eternl opens the wallet selection screen.
 
-## Restore a Wallet With a Seed Phrase
+## Restore a Wallet With a Seed Phrase {open}
 
 :::warning
 Only enter your seed phrase in an Eternl app or website you trust. Never share it with anyone. If you use a hardware wallet, connect the device instead of entering its seed phrase into Eternl.
