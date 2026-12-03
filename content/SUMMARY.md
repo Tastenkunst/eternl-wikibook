@@ -31,7 +31,8 @@
     * [Getting Started](using-eternl/getting-started-with-eternl/README.md)::/assets/icons/Book.svg
       * [Set Up Eternl and Create a Wallet](using-eternl/getting-started-with-eternl/set-up-eternl-and-create-a-wallet.md)::/assets/icons/CreateWallet.svg
       * [Add an Existing Wallet](using-eternl/getting-started-with-eternl/add-an-existing-wallet.md)::/assets/icons/RestoreWalletOutline.svg
-[//]: # (      * [Receive & Send]&#40;using-eternl/getting-started-with-eternl/receive-and-send.md&#41;::/assets/icons/ReceiveAndSend.svg)
+      * [Receive & Send](using-eternl/getting-started-with-eternl/receive-and-send.md)::/assets/icons/ReceiveAndSend.svg
+      * [Getting Started With Staking](using-eternl/getting-started-with-eternl/getting-started-with-staking.md)::/assets/icons/StakingOutline.svg
     * [Activating Eternl Pro](using-eternl/activating-eternl-pro.md)::/assets/icons/License.svg
     * [Settings](using-eternl/settings/README.md)::/assets/icons/Settings.svg
       * [Account Settings](using-eternl/settings/account-settings.md)::/assets/hugeicons/IconUser.svg
@@ -40,6 +41,7 @@
       * [App Utilities](using-eternl/settings/app-utilities.md)::/assets/hugeicons/IconUtilities.svg
       * [Developer Settings](using-eternl/settings/developer-settings.md)::/assets/icons/TestTube03.svg
     * [Manage Accounts](using-eternl/manage-accounts.md)::/assets/hugeicons/IconUser.svg
+    * [Wallet Backups and Restoration](using-eternl/wallet-backups.md)::/assets/icons/FileDownload.svg
     * [Staking](using-eternl/staking/README.md)::/assets/icons/StakingOutline.svg
       * [Staking in Eternl](using-eternl/staking/staking-in-eternl.md)
       * [Staking Mechanics](using-eternl/staking/staking-mechanics.md)

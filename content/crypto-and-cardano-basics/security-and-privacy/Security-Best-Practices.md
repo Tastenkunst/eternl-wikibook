@@ -6,7 +6,7 @@ Protecting your cryptocurrency assets begins with understanding how to properly 
 
 ## The Golden Rule: Your Seed Phrase
 
-A seed phrase (usually 12, 15, or 24 words) is the master key to your wallet. It contains all the data required to recover and control your funds. If you lose access to your device or forget your password, this phrase is your only way back in.
+A seed phrase (usually 12, 15, or 24 words) is the master key to your wallet. It can be used to restore access to your wallet and control your funds. Depending on the wallet, additional information, such as a passphrase, may also be needed for recovery.
 
 ### Never Store Your Seed Phrase Digitally
 
@@ -28,7 +28,7 @@ Safer Alternative: Write the seed phrase **on a physical medium** and store it s
 
 Since your seed phrase must never touch a digital environment, its physical record is the foundation of your security. To ensure your backup remains durable and protected from being damaged, misplaced, accidentally discarded, or accessed by unauthorized persons, follow these principles:
 
-* **Offline Storage:** Store your phrase on non-internet-connected media to remain immune to hacking and malware.
+* **Offline Storage:** Store your phrase offline to reduce the risk of it being exposed through hacking or malware.
 
 * **Physical Writing:** Write it on paper, but be aware that ink can fade or become unreadable over time.
 
@@ -42,39 +42,42 @@ Since your seed phrase must never touch a digital environment, its physical reco
 
 ### Hot Wallets vs. Cold Wallets
 
-#### Hot Wallets
+#### Software Wallets and Hardware Wallets
 
-* are internet-connected digital wallets that offer convenience for frequent transactions
-* Eternl v2.0 for example supports integrations with hardware wallets for enhanced security.
+A **software wallet** stores and uses private keys on a computer or phone. For example, when you create a wallet directly in Eternl, its private keys are encrypted and stored locally. You use the spending password to authorize transactions.
 
-#### Cold Wallets
+A **hardware wallet** is a separate device that stores private keys and signs transactions. You can connect it to Eternl to manage your wallet and prepare transactions. The hardware wallet is designed to confirm and sign transactions without transferring its private keys to Eternl.
 
-* function offline, reducing hack risks. 
+Hardware wallets communicate with Eternl in different ways. Some connect to a computer or phone, while others exchange information using QR codes. In both cases, the aim is to keep the private keys isolated from the connected device and online threats.
 
-Hardware wallets like Ledger Nano S, Trezor, and Keystone are common choices. Eternl v2.0 supports these hardware wallets, with more integrations planned, making it adaptable and secure for user needs. Investing in a hardware wallet is advisable when you manage amounts exceeding the hardware's cost.
+#### Hot Wallets and Cold Wallets
+
+The terms **hot wallet** and **cold wallet** describe how private keys are stored and used:
+
+* A **hot wallet** stores and uses its private keys on a device that connects to the internet, such as a computer or phone.
+* A **cold wallet** keeps its private keys isolated from internet-connected devices. A hardware wallet is a common way to do this: even when it communicates with a computer or phone, it is designed to keep the keys isolated from that device.
+
+Software and hardware describe the type of wallet, while hot and cold describe how the private keys are kept. They are closely related terms, but not exact synonyms: for example, software can also be used to manage keys on a device kept offline.
 
 :::warning
-Regardless of the wallet type, safeguarding the **seed phrase** is essential, as losing it can permanently prevent access to your assets. Always store the seed phrase securely offline to protect from digital and physical threats.
+Regardless of the wallet type, keep your **seed phrase** private and store it securely offline. Anyone who obtains it can gain control of your wallet. If you lose it and no longer have access to your wallet or another way to restore it, you may permanently lose access to your assets.
 :::
 
-
-| Feature      | Hot Wallet<br>(e.g. Eternl Mobile)  |      Cold Wallet<br>(Hardware Wallet)      |
-|:-------------|:-----------------------------------:|:------------------------------------------:|
-| Connectivity |     Connected to the internet.      |              Always offline.               |
-| Security     | Vulnerable to online hacks/malware. | Highest security; keys never leave device. |
-| Convenience  |     Fast for frequent trading.      |      Less convenient for quick moves.      |
-| Cost         |            Usually free.            |       Requires purchasing hardware.        |
+| Feature | Hot Wallet | Hardware Wallet |
+|:--------|:-----------|:----------------|
+| Private keys | Stored and used on a device that connects to the internet. | Stored and used on the hardware device, which is designed to keep them isolated from the connected computer or phone. |
+| Security | More exposed to online threats, such as malware on the device. | Provides additional protection by isolating the keys, but you still need to verify transactions and protect your seed phrase. |
+| Convenience | Transactions can be authorized directly on the computer or phone. | Transactions require confirmation on the hardware device. |
+| Cost | Software wallets are often free. | Requires purchasing a hardware device. |
 
 ### Using Eternl with Hardware Wallets
 
-For maximum security, combine Eternl with hardware wallets like Ledger, Trezor, or Keystone.
-Eternl v2 currently supports these integrations, with more hardware wallet providers planned for future updates to ensure maximum flexibility.
+Eternl supports hardware wallets such as Ledger, Trezor, and Keystone. A hardware wallet offers additional protection for your private keys, but you should still verify transaction details on the device before confirming.
 
-Eternl ensures master keys are encrypted with a spending password and stored locally.
-When paired with hardware, your private keys remain offline, and you must physically approve every transaction on the device.
+A hardware wallet cannot protect you if you share your seed phrase or approve a malicious transaction. Be cautious of unexpected messages, websites, and anyone claiming to offer support, and never share your seed phrase.
 
 :::info
-Note: Investing in a hardware wallet is generally advisable once the value of your cryptocurrency exceeds the cost of the device itself.
+For larger holdings, consider using a hardware wallet for additional protection.
 :::
 
 ### Strong Spending Passwords

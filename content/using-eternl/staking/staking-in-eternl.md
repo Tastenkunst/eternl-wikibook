@@ -82,6 +82,10 @@ You can manage governance delegation inside the **Governance** section of Eternl
 
 ## Staking Rewards
 
+After you delegate for the first time, rewards typically start arriving after about 15 to 20 days, depending on when you delegate during the epoch. If the pool does not earn rewards for its delegators in the relevant epoch, the first rewards may arrive later. Reward amounts can vary.
+
+For more about rewards and the factors that affect them, see [How Staking Works](/crypto-and-cardano-basics/cardano-basics/how-staking-works.md#epochs-and-rewards).
+
 Unclaimed rewards remain in the reward account and contribute to the account's stake. They do not need to be manually compounded.
 
 Rewards are stored separately from your spendable wallet balance until withdrawn.

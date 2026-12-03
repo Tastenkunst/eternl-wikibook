@@ -38,8 +38,10 @@ In older versions of Eternl, a **Persistent Data** toggle was available in the s
 
 Instead of relying on browser persistence, you should regularly export an **Eternl Wallet Backup**.
 
-* **Encryption:** These backups are exported as `.json` files and are **encrypted with your spending password**. Without this password, the file cannot be used to access your accounts.
+* **Encryption:** Backups of software wallets contain private keys encrypted with the wallet's spending password. The backup file can also be protected with a separate backup password.
 * **Convenience:** Importing a `.json` file restores your wallet name, account structure, and custom settings — details that a seed phrase alone cannot recover.
+
+For instructions, see [Wallet Backups and Restoration](/using-eternl/wallet-backups.md).
 
 :::info
 Note: A backup file is a convenience tool; it does not replace your 12-, 15-, or 24-word recovery phrase. Always keep your physical seed phrase written down in a secure, offline location.
@@ -53,7 +55,7 @@ If your wallets have disappeared and you have your backup file ready, follow the
 2. Click the **Add wallet** button at the bottom of the wallet list on the main screen.
 3. Select **More**.
 4. Click on **Import Backup**.
-5. Upload your previously exported `.json` file and enter the **spending password** you used when the file was created.
+5. Select your previously exported `.json` file. If it is protected with a backup password, enter that password when prompted.
 
 ---
 
@@ -65,7 +67,7 @@ This usually happens if you restored a different account index or used the wrong
 
 ### Can I import my backup into a different browser?
 
-Yes. Since the \`.json\` file is encrypted and contains your configuration, you can use it to "sync" your setup across different browsers or devices manually.
+Yes. You can import the `.json` file into another Eternl instance to restore the included wallets and settings.
 
 ### What if I don't have a backup or a seed phrase?
 

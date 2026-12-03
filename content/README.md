@@ -20,6 +20,7 @@ disableH2Collapse: true
 * [Eternl Analytics](using-eternl/eternl-analytics.md)::/assets/hugeicons/IconAnalyticsUp.svg
 * [Eternl Release Notes](eternl-updates-release-notes.md)::/assets/icons/Notebook.svg
 * [FAQ & Troubleshooting](faq-and-troubleshooting/README.md)::/assets/icons/Warning.svg
-* [Claiming the Glacier Airdrop](faq-and-troubleshooting/faq/claiming-the-glacier-airdrop-in-eternl-v2.md)::/assets/icons/Receive.svg
+* [Getting Started With Eternl](using-eternl/getting-started-with-eternl/README.md)::/assets/icons/Book.svg
+<!-- * [Claiming the Glacier Airdrop](faq-and-troubleshooting/faq/claiming-the-glacier-airdrop-in-eternl-v2.md)::/assets/icons/Receive.svg -->
 <!-- * [test external link](https://google.de)::/assets/hugeicons/IconUser.svg -->
 [[/custom-nav]]
