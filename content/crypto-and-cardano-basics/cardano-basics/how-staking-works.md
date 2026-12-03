@@ -20,9 +20,9 @@ Running a stake pool requires technical knowledge and ongoing maintenance. ADA h
 
 ## Delegation
 
-A staking credential identifies the stake associated with eligible addresses. When you delegate it to a pool, the protocol records your choice in a transaction. You can delegate to a different pool at any time by submitting another delegation transaction. The change takes effect after a delay in the epoch cycle, so rewards from your previous pool can continue for a while.
+A staking credential identifies the stake associated with eligible addresses. When you delegate it to a pool, the protocol records your choice in a transaction containing a delegation certificate, authorized by the staking credential. You can delegate to a different pool at any time by submitting another delegation transaction. The change takes effect after a delay in the epoch cycle, so rewards from your previous pool can continue for a while.
 
-In a typical wallet account, eligible ADA received at addresses linked to the delegated staking credential is included in later snapshots. Your spendable balance can change: ADA spent before a snapshot is no longer part of that snapshot. An address without a staking credential does not contribute stake through that address.
+In a typical wallet account, eligible ADA received at addresses linked to the delegated staking credential is included in later snapshots. Your spendable balance can change: ADA spent before a snapshot is no longer part of that snapshot. An address without a staking credential does not contribute stake through that address. For more about payment and staking credentials, see [Cardano Addresses](/crypto-and-cardano-basics/cardano-basics/cardano-addresses.md#payment-addresses-and-staking).
 
 Cardano allows stake to be distributed among multiple pools using multiple staking credentials. Eternl does not support this within a single account, but you can distribute ADA among multiple accounts and delegate each account to a different pool.
 
@@ -30,7 +30,9 @@ For the steps in Eternl, see [Staking in Eternl](/using-eternl/staking/staking-i
 
 ## Epochs and Rewards
 
-Cardano divides time into **epochs** of approximately five days. The protocol takes snapshots of stake and uses them in the process of selecting pools and calculating rewards. As a result, a new delegation does not produce rewards immediately. The first rewards typically arrive after about 15 to 20 days, depending on when you delegate and whether the pool produces blocks.
+Cardano divides time into **epochs** of approximately five days. At each epoch boundary, the protocol records a snapshot of stake and delegations. These snapshots are used in later epochs to select pools for block production and calculate rewards. Rewards earned in one epoch are distributed two epochs later.
+
+As a result, a new delegation does not produce rewards immediately. The first rewards typically arrive after about 15 to 20 days, depending on when you delegate and whether the pool produces blocks. When you change pools, rewards from the previous pool can continue during the transition; the change is reflected in your rewards after several epochs.
 
 Rewards are calculated and distributed by the protocol, not sent manually by the pool operator. They come from transaction fees and the monetary reserve. They depend on factors including the delegated stake, pool performance, fees, and protocol parameters. Rewards can vary and are not guaranteed for every epoch.
 

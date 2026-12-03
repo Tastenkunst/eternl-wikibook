@@ -13,7 +13,7 @@ Let’s first have a look at the parameters displayed in Eternl’s staking sect
 
 ## Saturation
 
-* **Saturation** refers to the point at which a stake pool is fully utilized.
+* **Saturation** describes a pool's delegated stake in relation to its saturation point.
 
 Each stake pool has an optimal size, and when it reaches this size, it is considered saturated. Delegating more ADA to a saturated pool will not increase the rewards; in fact, it may reduce them. This is because the rewards are shared among all delegators, and an oversaturated pool dilutes these rewards.
 
@@ -31,7 +31,7 @@ There are two main types of fees:
 
 #### Fixed Fee \ \[₳]
 
-A set amount of ADA that is taken from the pool's rewards before they are distributed to delegators. This is typically used to cover the operational costs of running the pool. For quite a while 340 ADA was considered a reasonable fee, but this amount has been reduced to 170 ADA lately.
+A set amount of ADA that is taken from the pool's rewards before they are distributed to delegators. This is typically used to cover the operational costs of running the pool. The network sets a minimum fixed cost; a pool operator can choose a higher amount.
 
 #### Variable Fee (Margin) \ \[%]
 
@@ -39,13 +39,13 @@ A percentage of the remaining rewards after the fixed fee is deducted. This is t
 
 ### Luck
 
-**Luck** is calculated by first determining which percentage of the global stake the current stake pool holds. Then the same percentage of the overall number of transactions of the current epoch is considered to be 100% luck. So the number of transactions a pool is expected to process into blocks is consistent with its share of the global stake.
+**Luck** reflects the randomness involved in selecting stake pools to produce blocks. A pool's share of the active stake influences how often it is expected to be selected, but the actual number of opportunities can vary, especially over shorter periods. This is separate from how reliably the pool produces its assigned blocks.
 
 ### Return on Stake (RoS)
 
-* **Return on Stake (RoS)** is the annualized percentage return that delegators can expect to earn by staking their ADA in a particular pool.
+* **Return on Stake (RoS)** expresses staking rewards as an annualized percentage of the delegated ADA. It can help delegators estimate what they might earn from a pool.
 
-RoS is often expressed in terms of the `e12` epoch, meaning it is calculated based on the rewards received over 12 epochs. This metric helps delegators estimate the potential earnings from their staked ADA.
+Eternl displays a moving average based on the past 12 epochs. This provides a useful indication, although future rewards can differ from past results.
 
 > **Example**
 >
@@ -55,11 +55,11 @@ RoS is often expressed in terms of the `e12` epoch, meaning it is calculated bas
 > * **Fixed Fee:** 170 ADA per epoch
 > * **Variable Fee:** 2%
 > * **Saturation Point:** 64 million ADA
-> * **RoS (e12):** 5%
+> * **RoS (12-epoch average):** 2%
 
 ***
 
-> If the pool has reached its saturation point, delegators can expect to earn a RoS of approximately 5% annually on their staked ADA. The pool operator will take 170 ADA as a fixed fee and 2% of the remaining rewards as a variable fee.
+> In this example, the pool's RoS of approximately 2% provides an indication of its annualized return, not a guarantee of future rewards. The pool operator takes 170 ADA as a fixed fee and 2% of the remaining rewards as a variable fee.
 
 ***
 
@@ -107,5 +107,3 @@ Pools are first sorted by their pledge amount, but only if their margin is below
 After all calculations, the pools are sorted by their final scores to determine the display order.
 
 > This method ensures that highly pledged, well-staked, and efficient single-operator pools with low margins are incentivized and prominently displayed.
-
-This version will display correctly and cleanly on GitBook, preserving your original formatting intent while using GitBook-supported callouts and structure. Let me know if you'd like it styled with custom GitBook blocks or code injections for enhanced visuals.

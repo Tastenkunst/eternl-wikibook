@@ -7,14 +7,14 @@ This guide explains how to receive and send ADA and other Cardano native assets 
 To receive funds, share a receiving address with the person or service sending them. The address identifies where the funds should be sent.
 
 1. Click **Receive** in the sidebar.
-2. Select the account that should receive the funds in the wallet list.
+2. Make sure the account that should receive the funds is selected in the wallet list.
 3. Click **Copy address** and share the address with the sender. Alternatively, the sender can scan the displayed QR code.
 
 [[carousel title="Receive ADA and Other Assets" steps=true start=1]]
 ### Click "Receive" in the sidebar
 ![Receive ADA and Other Assets - Step 1](/assets/pictures/receive_and_send-receive-0.jpg)
 
-### Select the account that should receive the funds in the wallet list
+### Check the selected account
 ![Receive ADA and Other Assets - Step 2](/assets/pictures/receive_and_send-receive-1.jpg)
 
 ### Click "Copy address" or use the QR code
@@ -46,7 +46,7 @@ Make sure the sender uses the Cardano network and, when sending from an exchange
 Make sure you have the correct recipient details before you begin. If you are sending to an exchange or another service, check that it supports the asset and the Cardano network and follow its deposit instructions.
 
 1. Click **Send** in the sidebar.
-2. Select the account you want to send from in the wallet list.
+2. Make sure the account you want to send from is selected in the wallet list.
 3. Choose the recipient:
    - Paste a Cardano address or enter an ADA Handle in the address field.
    - Start typing a wallet or account name or an address book entry and select the intended recipient from the results.
@@ -62,7 +62,7 @@ Make sure you have the correct recipient details before you begin. If you are se
 ### Click "Send" in the sidebar
 ![Send ADA and Other Assets - Step 1](/assets/pictures/receive_and_send-send-0.jpg)
 
-### Select the account you want to send from in the wallet list
+### Check the selected account
 ![Send ADA and Other Assets - Step 2](/assets/pictures/receive_and_send-send-1.jpg)
 
 ### Choose the recipient

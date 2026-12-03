@@ -1,0 +1,25 @@
+Wiki TODO
+
+- Consider displaying the parent section or a breadcrumb above article titles, especially on mobile and when opening search results. This could provide context for shorter titles such as “Staking” under Getting Started. Check how duplicate titles should appear in navigation and search before deciding on the design.
+
+
+- Eternl Hub
+    - tx signing on another device
+
+- Governance
+    - Create an article about the Governance page, including browsing DReps, their details, and voting history. Link to it from the DRep selection instructions in Getting Started with Staking.
+
+
+----------------------
+----------------------
+Questions to clarify
+
+- Manual reward withdrawal without an active governance delegation:
+    - Verify the full flow in the app, including how the prerequisite governance delegation and reward withdrawal are presented for signing, whether Always Abstain can be changed, how the two transactions are submitted, and whether the withdrawal succeeds after the delegation.
+    - Check whether Cardano requires the delegation and withdrawal to be separate transactions, and whether the delegation must already be confirmed before the withdrawal is submitted.
+    - Once verified, review the Staking and Rewards troubleshooting article: it currently suggests that the withdrawal button may be inactive because of the governance delegation. The current code instead disables the button when no rewards are available or the account is syncing.
+
+- DRep Compensation and Auto Withdrawal:
+    - Verify whether the selected reward percentage is actually paid to the DRep when rewards are withdrawn, and whether Auto Withdrawal is disabled while compensation is active. The current code review found metadata handling and a UI warning, but did not confirm both behaviors in transaction building.
+    - Clarify the intended behavior and how the UI should explain the relationship between DRep Compensation and Auto Withdrawal. If compensation payments are not implemented, check whether the option should be hidden until they work.
+    - Once the behavior is confirmed, review the donation wording and decide whether the Staking articles need an explanation. Testing is currently blocked by the lack of an account with compensation enabled and outstanding rewards.

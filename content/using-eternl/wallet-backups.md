@@ -31,7 +31,7 @@ The backup contains the data selected when it was created. Create a new backup a
 
 The export includes the selected wallet, its wallet and account settings, names, and transaction notes.
 
-1. Select the wallet you want to back up.
+1. Make sure the wallet you want to back up is selected in the wallet list.
 2. Open **Settings > Wallet Settings > Export Wallet**.
 3. Enable **Password Protection** and set a password to encrypt the exported file.
 4. Click **Export Wallet** to save the file.

@@ -14,7 +14,7 @@ The license is linked to a License Account and applies to the currently selected
 
 1. Click the **Pro** button in the Top Bar to open the **Pro plan** window.
 2. **Select a Plan** (currently **Individual Yearly** or **Business Yearly**).
-3. Select the account you want to use as the **License Account**.
+3. Make sure the account you want to use is selected as the **License Account**.
 4. Click **Check Pro Access**.
 5. **Sign** the **wallet proof**.
 6. If no existing license is found, the **Dodo Payments checkout** opens in a new tab. Review the purchase details and complete the payment.
@@ -28,7 +28,7 @@ The license is linked to a License Account and applies to the currently selected
 ### Select a Plan
 ![Buy and Activate a Pro License - Step 2](/assets/pictures/activating_eternl_pro-1.jpg)
 
-### Select a License Account
+### Check the License Account
 ![Buy and Activate a Pro License - Step 3](/assets/pictures/activating_eternl_pro-2.jpg)
 
 ### Click "Check Pro Access"
@@ -62,7 +62,7 @@ If you paid but did not complete the on-chain activation, reopen the **Pro plan*
 If your account has an active Pro license or a Business seat, you can activate Pro in another Eternl instance. An Individual Pro license can be activated on up to three Eternl instances, for example on your desktop and mobile devices.
 
 1. Make sure the account linked to the license or Business seat is available in this Eternl instance.
-2. Click the **Pro** button in the Top Bar to open the **Pro plan** window, then select that account as the **License Account**.
+2. Click the **Pro** button in the Top Bar to open the **Pro plan** window, then make sure that account is selected as the **License Account**.
 3. Click **Check Pro Access** and sign the wallet proof.
 4. Follow the prompts to activate Pro in this instance, including signing the wallet proof when requested.
 

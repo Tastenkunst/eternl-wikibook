@@ -44,7 +44,6 @@
     * [Wallet Backups and Restoration](using-eternl/wallet-backups.md)::/assets/icons/FileDownload.svg
     * [Staking](using-eternl/staking/README.md)::/assets/icons/StakingOutline.svg
       * [Staking in Eternl](using-eternl/staking/staking-in-eternl.md)
-      * [Staking Mechanics](using-eternl/staking/staking-mechanics.md)
       * [Stake Pool Rating](using-eternl/staking/stake-pool-rating.md)
     * [Multi-Sig](using-eternl/multi-sig.md)::/assets/icons/MultiSigGradient.svg
     * [Using the DApp Browser](using-eternl/using-the-dapp-browser.md)::/assets/icons/Globe.svg

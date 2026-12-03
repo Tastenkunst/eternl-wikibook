@@ -2,27 +2,31 @@
 
 Staking on Cardano is liquid, meaning your ADA never leave your wallet and are never locked. However, the protocol follows specific rules regarding timing and governance that can be confusing.
 
-### Where are my rewards? (The 3-Epoch Rule)
-* **Problem:** You started staking or switched to a new pool, but you don't see any rewards yet.
-* **Explanation:** Cardano uses a snapshot system. It takes **3 full epochs** (approx. 15–20 days) before you receive your first rewards from a new pool.
-* **Note:** This is a protocol-level delay and not an error in Eternl. Your rewards will start to appear automatically after this period.
+### Where are my rewards?
+* **Problem:** You started staking, but you don't see any rewards yet.
+* **Explanation:** Cardano uses an epoch-based snapshot system. First rewards typically arrive after about 15–20 days, depending on when you delegated. If the pool does not earn rewards for its delegators in the relevant epoch, they may arrive later.
+* **Pool changes:** When you switch pools, it takes several epochs for the change to be reflected in your rewards. In the meantime, you may still receive rewards from your previous pool. Switching pools does not itself interrupt staking.
+
+For more about timing and rewards, see [How Staking Works](/crypto-and-cardano-basics/cardano-basics/how-staking-works.md#epochs-and-rewards).
 
 ### Why is 2 ADA "missing" from my balance?
-* **Problem:** Your total balance decreased by 2 ADA when you started staking for the first time.
-* **Explanation:** When you first register your stake key on the blockchain, the Cardano network requires a **2 ADA deposit** (Stake Key Registration).
-* **Solution:** This is not a fee, but a refundable deposit. If you ever decide to completely undelegate and deregister your stake key, you will receive these 2 ADA back.
+* **Problem:** Your balance decreased when you started staking for the first time.
+* **Explanation:** Registering your stake key requires a refundable deposit, currently **2 ADA** on Cardano mainnet, as well as a transaction fee.
+* **Solution:** The deposit is returned when you deregister your stake key. Deregistration also requires a transaction and its associated fee. See [Unstake an Account](/using-eternl/staking/staking-in-eternl.md#unstake-an-account).
 
 ### Cannot Withdraw Rewards (DRep Delegation)
 * **Problem:** You try to withdraw/claim your staking rewards, but the transaction fails or the button is inactive.
-* **Cause:** Since the Voltaire governance era, the Cardano protocol requires you to be **delegated to a DRep** (Decentralized Representative) to withdraw rewards.
+* **Cause:** A governance delegation is required to withdraw rewards. In Eternl, a selected DRep (Delegated Representative) must also be active.
 * **Solution:** 
     * Navigate to the Governance section.
-    * Ensure you have delegated your voting power to a DRep (or selected an option like "Always Abstain").
-    * Once your DRep delegation is active, you will be able to withdraw your rewards.
+    * Delegate to an active DRep, or choose **Always Abstain** or **Always No Confidence**.
+    * Review and sign the delegation transaction before withdrawing your rewards.
+
+For more information, see [Governance Requirement for Reward Withdrawals](/using-eternl/staking/staking-in-eternl.md#important-governance-requirement-for-reward-withdrawals).
 
 ### Switched Pools - Old Pool is still showing
 * **Problem:** You switched your delegation to a new pool, but Eternl still shows the old pool name.
-* **Explanation:** Due to the epoch-based snapshot system, your delegation to the new pool only becomes active after a certain period.
-:::info
-The "Current" pool will update automatically according to the blockchain's timeline. You don't need to take any further action.
-:::
+* **What to check:** Make sure the delegation transaction was submitted and confirmed, and that your account is synchronized. Check that the intended account is selected.
+* **Note:** A pool change takes time to be reflected in rewards because of the epoch-based snapshot system. This is separate from the display of your latest delegation.
+
+For the delegation steps, see [Staking in Eternl](/using-eternl/staking/staking-in-eternl.md#delegate-to-a-stake-pool).
