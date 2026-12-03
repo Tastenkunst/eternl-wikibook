@@ -8,7 +8,7 @@ Eternl is a non-custodial wallet. You are responsible for keeping your wallets a
 
 For more information, see [What Is a Seed Phrase?](/crypto-and-cardano-basics/security-and-privacy/what-is-a-seed-phrase.md) and [Security Best Practices](/crypto-and-cardano-basics/security-and-privacy/Security-Best-Practices.md).
 
-## Set Up Eternl
+## Set Up Eternl {open}
 
 1. Open [eternl.io](https://eternl.io) in your browser, or install and open the Eternl browser extension or the Eternl app for iOS or Android. Click **Start setup**.
 2. Review the available settings, such as language, currency, and network. Adjust them if needed, then click **Next**.

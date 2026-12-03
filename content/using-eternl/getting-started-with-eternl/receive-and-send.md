@@ -2,7 +2,7 @@
 
 This guide explains how to receive and send ADA and other Cardano native assets using Eternl.
 
-## Receive ADA and Other Assets {open}
+## Receive ADA and Other Assets
 
 To receive funds, share a receiving address with the person or service sending them. The address identifies where the funds should be sent.
 
