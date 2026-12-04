@@ -7,11 +7,11 @@ Staking allows you to participate in securing Cardano by delegating your ADA to 
 Registering an account for staking requires a refundable deposit and a transaction fee. Changing to another stake pool does not require another deposit while the account remains registered, but it does require a transaction fee.
 
 :::info
-**TITANstaking** and **TITANstaking #2** are stake pools operated by the Eternl team. If you would like to support Eternl, consider delegating to one of them.
+**TITANstaking** and **TITANstaking #2** are stake pools operated by the Eternl team. Consider delegating to one of them.
 :::
 
 :::warning
-**Be aware:** If your account has no governance delegation or is delegated to an inactive DRep, Eternl automatically adds a governance delegation to the staking transaction with the default setting **Always Abstain**. With this choice, you do not delegate your voting power to a DRep (Delegated Representative). If you want a DRep to vote on your behalf, select one before signing.
+**Be aware:** If your account has no governance delegation or is delegated to an inactive DRep, Eternl automatically adds a governance delegation to the staking transaction with the default setting **Always Abstain**. With **Always Abstain**, you do not delegate your voting power to a DRep (Delegated Representative). If you do not want to abstain, change this selection before signing.
 :::
 
 :::info
@@ -93,6 +93,8 @@ Eternl includes unwithdrawn rewards in the displayed total balance of your accou
 ADA holders can participate in governance by delegating their voting power to a **DRep** (Delegated Representative), who votes on governance actions on their behalf. This is separate from delegation to a stake pool. For more about DReps and governance, see [Governance & Catalyst](/crypto-and-cardano-basics/cardano-basics/governance-and-catalyst.md#how-to-participate).
 
 To withdraw rewards, your account also needs a governance delegation. In Eternl, you can delegate to an active DRep or choose **Always Abstain** or **Always No Confidence**. Rewards can continue to accumulate before you make this choice.
+
+You can change your governance delegation at any time on the **Governance** page. Doing so requires an on-chain transaction, which incurs a network fee.
 
 Eternl's **Auto Withdrawal** is enabled by default. When possible, it includes available rewards in another transaction from the account, which can reduce the total fees compared with a separate withdrawal. If the account has no governance delegation or its DRep is inactive, Eternl may prepare an additional governance delegation transaction with **Always Abstain** selected. You can change that choice before signing. Auto Withdrawal can be changed in Account Settings. For more details, see [Auto Withdrawal](/using-eternl/staking/staking-in-eternl.md#auto-withdrawal).
 

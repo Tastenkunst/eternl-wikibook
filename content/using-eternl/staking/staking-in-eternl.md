@@ -35,11 +35,11 @@ Each stake pool displays useful information such as:
 | ROS        | Estimated Return on Stake          |
 
 :::info
-**TITANstaking** and **TITANstaking #2** are stake pools operated by the Eternl team. If you would like to support Eternl, consider delegating to one of them.
+**TITANstaking** and **TITANstaking #2** are stake pools operated by the Eternl team. Consider delegating to one of them.
 :::
 
 :::warning
-**Be aware:** If your account has no governance delegation or is delegated to an inactive DRep, Eternl automatically adds a governance delegation to the staking transaction with the default setting **Always Abstain**. With this choice, you do not delegate your voting power to a DRep (Delegated Representative). If you want a DRep to vote on your behalf, select one before signing.
+**Be aware:** If your account has no governance delegation or is delegated to an inactive DRep, Eternl automatically adds a governance delegation to the staking transaction with the default setting **Always Abstain**. With **Always Abstain**, you do not delegate your voting power to a DRep (Delegated Representative). If you do not want to abstain, change this selection before signing.
 :::
 
 :::info
@@ -125,7 +125,7 @@ The built-in options allow reward withdrawals without selecting a DRep.
 Eternl checks whether the selected DRep is active when preparing a withdrawal. If the DRep is inactive, delegate to an active DRep or choose one of the built-in voting options to withdraw rewards.
 
 :::success
-You can manage governance delegation inside the **Governance** section of Eternl.
+You can change your governance delegation at any time on the **Governance** page. Doing so requires an on-chain transaction, which incurs a network fee.
 :::
 
 ***
