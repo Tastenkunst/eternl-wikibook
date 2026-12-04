@@ -24,7 +24,7 @@ If you encounter an error while building, signing or submitting a transaction, p
 ## Error Signing a Transaction
 
 ### Hardware Wallet Issues
-* **Transaction hash mismatch:** This usually means your hardware wallet's **firmware** or the Cardano app on the device is outdated. Please update your device via Ledger Live / Trezor Suite.
+* **Transaction hash mismatch:** Check whether your hardware wallet's **firmware** or Cardano app needs an update. If you use a Trezor passphrase wallet, also check that the correct passphrase wallet is open in Trezor Suite. See [Trezor Passphrase Wallets](/using-eternl/trezor-passphrase-wallets.md) for more information.
 * **Wrong Device:** If you use multiple hardware wallets, ensure you have connected and unlocked the specific device that belongs to the account you are currently using in Eternl.
 
 

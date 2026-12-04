@@ -68,7 +68,6 @@
     * [DApp Connection Issues](faq-and-troubleshooting/troubleshooting/dapp-connection-issues.md)::/assets/icons/DApp2.svg
     * [Staking & Rewards](faq-and-troubleshooting/troubleshooting/staking-and-rewards.md)::/assets/icons/StakingOutline.svg
     * [MonsterSwap Issues](faq-and-troubleshooting/troubleshooting/monster-swap-issues.md)::/assets/icons/ArrowHorizontal.svg
-    * [Trezor Issues](using-eternl/trezor-passphrase-wallets.md)::/assets/icons/Access.svg
 
 * [For Developers](for-developers/README.md)
     * [DApp Browser Integration](for-developers/dapp-browser-integration.md)

@@ -63,7 +63,7 @@ Every unique passphrase opens a different wallet. This means:
 - a typo opens a different wallet
 - a different keyboard layout may enter a different passphrase
 
-If the wallet looks empty, your funds may not be gone. You may simply have opened a different passphrase wallet. Because apparently one invisible character can decide whether your wallet exists. Very normal technology.
+If the wallet looks empty, you may have opened a different passphrase wallet. Check that you entered the exact passphrase used for your wallet.
 
 ## Signing in Eternl
 
