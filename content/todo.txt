@@ -2,6 +2,8 @@ Wiki TODO
 
 - Consider displaying the parent section or a breadcrumb above article titles, especially on mobile and when opening search results. This could provide context for shorter titles such as “Staking” under Getting Started. Check how duplicate titles should appear in navigation and search before deciding on the design.
 
+- Search results: Consider showing parent section names instead of the URL path. Compare readability and space requirements before deciding.
+
 
 - Eternl Hub
     - tx signing on another device
@@ -13,6 +15,11 @@ Wiki TODO
 ----------------------
 ----------------------
 Questions to clarify
+
+- Trezor passphrase wallet flow:
+    - With a Trezor user, verify how an existing passphrase wallet is selected when connecting and signing in Eternl, including whether it must be opened in Trezor Suite beforehand and whether the passphrase needs to be entered again during signing.
+    - Check the steps and prompts in Trezor Suite Desktop and, separately, how the flow differs in Eternl's mobile apps. Review the Trezor Passphrase Wallets article after the behavior is confirmed.
+    - Check whether the quoted error messages in the article need updating.
 
 - Manual reward withdrawal without an active governance delegation:
     - Verify the full flow in the app, including how the prerequisite governance delegation and reward withdrawal are presented for signing, whether Always Abstain can be changed, how the two transactions are submitted, and whether the withdrawal succeeds after the delegation.

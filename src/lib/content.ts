@@ -251,6 +251,7 @@ function buildMissingDoc(filePath: string, title: string): DocPage {
 }
 
 function buildSearchIndex(): SearchEntry[] {
+  const parser = new DOMParser();
   return flatNav
     .map((item) => {
       const doc = docsByRoute.get(item.routePath);
@@ -258,7 +259,7 @@ function buildSearchIndex(): SearchEntry[] {
         return null;
       }
       return {
-        title: doc.title,
+        title: parser.parseFromString(doc.title, 'text/html').body.textContent?.replace(/\s+/g, ' ').trim() || item.title,
         routePath: doc.routePath === '/' ? '/home' : doc.routePath,
         text: stripHtml(doc.html)
       };
