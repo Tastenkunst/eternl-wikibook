@@ -15,6 +15,7 @@ import mediumZoom             from 'medium-zoom';
 import {
   type NavItem,
   getDocByRoute,
+  getParentNavigation,
   getPrevNext,
   resolveNavigationLink
 }                             from '@/lib/content';
@@ -23,10 +24,12 @@ import Toc                    from '@/components/Toc.vue';
 import NavGrid                from '@/components/NavGrid.vue';
 import ProButton              from '@/components/ProButton.vue';
 import StepsCarousel          from '@/components/StepsCarousel.vue';
+import Breadcrumbs            from '@/components/Breadcrumbs.vue';
 
 const route = useRoute();
 const routePath = computed(() => normalizePath(route.path));
 const doc = computed(() => getDocByRoute(routePath.value));
+const parentNavigation = computed(() => getParentNavigation(routePath.value));
 const prevNext = computed(() => getPrevNext(routePath.value));
 const isDark = ref(false);
 
@@ -436,6 +439,8 @@ function wrapSections(html: string): string {
       <div v-if="coverSrc" class="mb-6 overflow-hidden rounded-2xl border border-ink-10">
         <img :src="coverSrc" alt="" class="banner-image h-48 w-full object-cover" />
       </div>
+
+      <Breadcrumbs v-if="parentNavigation.length" :items="parentNavigation" />
 
       <header class="mb-1.5">
 <!--        <p v-if="doc.description" class="text-sm text-ink-70">{{ doc.description }}</p>-->

@@ -134,6 +134,25 @@ export function getDocByRoute(routePath: string): DocPage | undefined {
   return docsByRoute.get(normalized);
 }
 
+export function getParentNavigation(routePath: string): NavLink[] {
+  const normalized = normalizeRoutePath(routePath === '/home' ? '/' : routePath);
+
+  function findParents(items: NavItem[], parents: NavLink[]): NavLink[] | undefined {
+    for (const item of items) {
+      if (!item.external && item.routePath === normalized) return parents;
+
+      const nextParents = !item.external && item.routePath && item.routePath !== '/'
+        ? [...parents, { title: item.title, routePath: item.routePath }]
+        : parents;
+      const found = findParents(item.children, nextParents);
+      if (found) return found;
+    }
+    return undefined;
+  }
+
+  return findParents(navTree, []) ?? [];
+}
+
 export function getPrevNext(routePath: string): { prev?: NavLink; next?: NavLink } {
   const normalized = normalizeRoutePath(routePath);
   const index = flatNav.findIndex((item) => item.routePath === normalized);
