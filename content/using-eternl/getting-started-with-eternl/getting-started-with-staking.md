@@ -23,7 +23,7 @@ The Eternl team also participates in Cardano governance through the **Eternl DRe
 3. Click **Stake** to open the list of available stake pools. If the account is already delegated, click **Open pool list** instead.
 4. Find the pool you want to delegate to. You can search for a pool by its name or ticker. (Eternl operates the pools **TITANstaking** and **TITANstaking #2**.)
 5. Click **Delegate** on that pool.
-6. Eternl opens the Send page with a transaction prepared for your delegation. If your account has no governance delegation yet, Eternl automatically adds one with **Always Abstain** selected. To choose a DRep (Delegated Representative) instead, see [Choose a DRep](#choose-a-drep) below before continuing.
+6. Eternl opens the Send page with a transaction prepared for your delegation. If your account has no governance delegation or its DRep is inactive, Eternl automatically adds a governance delegation with **Always Abstain** selected. To choose a DRep (Delegated Representative) instead, see [Choose a DRep](#choose-a-drep) below before continuing.
 7. Review the selected stake pool and, if shown, the governance delegation. Click **Sign Now**.
 8. Review the transaction. You can optionally click Open Details to see more information. If everything is correct, **Sign** the transaction using your spending password or hardware wallet.
 
@@ -43,7 +43,7 @@ The Eternl team also participates in Cardano governance through the **Eternl DRe
 ### Click "Delegate" on that pool
 ![Delegate to a Stake Pool - Step 5](/assets/pictures/getting_started-staking-4.jpg)
 
-### Check the prepared transaction. Be aware: If your account has no governance delegation, Eternl automatically adds Always Abstain. Choose a DRep instead if you want to participate in governance.
+### Check the prepared transaction. Be aware: If your account has no governance delegation or its DRep is inactive, Eternl automatically adds Always Abstain. Choose a DRep instead if you want to participate in governance.
 ![Delegate to a Stake Pool - Step 6](/assets/pictures/getting_started-staking-5.jpg)
 
 ### Click "Sign Now"
@@ -62,7 +62,7 @@ To replace **Always Abstain** with a DRep in the prepared transaction:
 
 1. Click **Choose** next to the governance delegation.
 2. Find the DRep you want to delegate to. You can search for a DRep by name.
-3. Optionally you can click a DRep to view its details and voting history. Click **Delegate** for the DRep you want to choose.
+3. Optionally, click a DRep to view its details and voting history. Click **Delegate** for the DRep you want to choose.
 4. Review your selection. You can optionally donate a percentage of your staking rewards to the DRep. Click **Delegate** to add the selection to the transaction, then continue with step 7 of [Delegate to a Stake Pool](#delegate-to-a-stake-pool) above.
 
 [[carousel title="Choose a DRep" steps=true start=1]]
