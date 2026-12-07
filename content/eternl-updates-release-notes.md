@@ -2,9 +2,38 @@
 
 # Releases
 
-## v2.3.3.0 {open}
+## v2.3.4.6 {open}
 
-Released — 25.11.2026  
+Released — 04.12.2026  
+(Changes since v2.3.3.1)
+
+### Summary
+
+- Faster transaction history, more reliable transaction submission, and improved hardware-wallet signing.
+
+### Fixes and improvements
+
+- Speed up **transaction-history navigation and pagination**, especially for large accounts.
+- Sign **multiple accounts of the same Ledger wallet together**, reducing repeated transaction reviews.
+- Show **Bluetooth discovery during signing** while waiting for a Ledger or OneKey device.
+- Automatically load **transaction details for histories of up to 1,000 transactions**.
+- Improve **history loading indicators** and remember the manual loading panel's expanded state.
+- Keep **signed transactions available for retry** after timeouts or uncertain submission errors.
+- Allow more time for **DApp transaction submissions** to complete.
+- Clear **confirmed transactions from the send page** once all involved accounts refresh their balances.
+
+Deployment status
+
+> - ✓ available - eternl.io
+> - ✓ available - beta.eternl.io
+> - ✓ available - Eternl Extension
+> - ✓ available - Eternl Beta
+> - submitted - Android app
+> - submitted - iOS app
+
+## v2.3.3.1
+
+Released — 26.11.2026  
 (Changes since v2.3.2.5)
 
 ### Summary
@@ -22,12 +51,10 @@ Deployment status
 
 > - ✓ available - eternl.io
 > - ✓ available - beta.eternl.io
-> - submitted - Eternl Extension
-> - submitted - Eternl Beta
-> - submitted - Android app
-> - submitted - iOS app
-
-We will be releasing the extension tomorrow, 26th Nov.
+> - ✓ available - Eternl Extension
+> - ✓ available - Eternl Beta
+> - ✓ available - Android app
+> - ✓ available - iOS app
 
 ## v2.3.2.5
 
