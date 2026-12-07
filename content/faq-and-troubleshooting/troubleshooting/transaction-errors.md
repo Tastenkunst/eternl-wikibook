@@ -9,22 +9,22 @@ If you encounter an error while building, signing or submitting a transaction, p
 ## Error Creating a Transaction
 
 ### Governance & DRep Issues
-* **Problem:** The transaction fails because it tries to claim staking rewards automatically.
-* **Solution:** Since the Voltaire era, claiming rewards requires delegation to an **active DRep**. Please check if you are delegated to a DRep and ensure they are still active.
+* **Problem:** A reward withdrawal fails, or rewards are not withdrawn automatically.
+* **Solution:** In Eternl, withdrawing rewards requires a governance delegation to an active DRep or one of the built-in options, **Always Abstain** or **Always No Confidence**. With Auto Withdrawal enabled, Eternl may prepare an additional prerequisite transaction with **Always Abstain** selected. You can choose another governance delegation before signing. Review the prepared transactions and their fees. See [Governance Requirement for Reward Withdrawals](/using-eternl/staking/staking-in-eternl.md#important-governance-requirement-for-reward-withdrawals).
 
 ### Insufficient Funds / Min-ADA
 * **Problem:** "Insufficient funds" or "Output too small" errors.
-* **Solution:** Every transaction on Cardano requires a small amount of ADA to be sent along with tokens (Min-ADA). Ensure you have enough **available (unlocked) ADA** to cover both the transaction fees and the Min-ADA requirement.
+* **Solution:** When sending native assets, a minimum amount of ADA (Min-ADA) must be sent with them. Make sure you have enough **available ADA** to cover this amount and the transaction fee.
 
 ### Smart Contract & Collateral
 * **Problem:** Interactions with DApps fail.
-* **Solution:** Ensure you have at least one **Collateral (5 ADA)** set up in your account settings. This is mandatory for interacting with smart contracts.
+* **Solution:** If the transaction requires collateral and no suitable UTxO is available, check **Collateral** in Account Settings. Eternl can select a suitable UTxO automatically; if needed, **Set Collateral** creates a 5 ADA UTxO for this account.
 
 
 ## Error Signing a Transaction
 
 ### Hardware Wallet Issues
-* **Transaction hash mismatch:** This usually means your hardware wallet's **firmware** or the Cardano app on the device is outdated. Please update your device via Ledger Live / Trezor Suite.
+* **Transaction hash mismatch:** Check whether your hardware wallet's **firmware** or Cardano app needs an update. If you use a Trezor passphrase wallet, also check that the correct passphrase wallet is open in Trezor Suite. See [Trezor Passphrase Wallets](/using-eternl/trezor-passphrase-wallets.md) for more information.
 * **Wrong Device:** If you use multiple hardware wallets, ensure you have connected and unlocked the specific device that belongs to the account you are currently using in Eternl.
 
 

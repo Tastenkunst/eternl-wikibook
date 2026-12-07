@@ -292,31 +292,26 @@ When this feature is **enabled**, Eternl applies advanced logic to optimize how 
 
 ## Auto Withdrawal
 
-Automatically claims and withdraws your accrued staking rewards whenever you send an outgoing transaction. This setting is **enabled by default**.
+When possible, automatically includes available staking rewards in another transaction from the account. This setting is **enabled by default**.
 
 ---
 
 **When to use it:**
 * Keep it enabled to seamlessly collect pending staking rewards alongside regular transactions, saving time and extra network fees.
-* Disable it if you prefer to accumulate rewards on-chain or need to resolve transaction errors caused by missing or inactive DRep delegation.
+* Disable it if you prefer to accumulate rewards in your reward account.
 
 ---
 
-**Active DRep Delegation Required (CIP-1694)**
+**Governance Delegation and Reward Withdrawals**
 
-When **Auto Withdrawal** is enabled, Eternl attaches a reward withdrawal directly to every outgoing transaction. Under Cardano's governance rules, claiming staking rewards **requires an active delegation to an active DRep** (or choosing **Abstain** / **No Confidence**).
+To withdraw rewards in Eternl, the account needs a governance delegation to an active DRep or one of the built-in options, **Always Abstain** or **Always No Confidence**.
 
 :::warning
-Transactions will **fail** when Auto Withdrawal is enabled if:
-* You have not delegated to a DRep yet.
-* Your current DRep has become **inactive**.
+If rewards are available but the account has no governance delegation or its DRep is inactive, Eternl may prepare an additional prerequisite transaction with **Always Abstain** selected. You can choose a different governance delegation before signing. Review the prepared transactions, including their fees.
 :::
 
 :::info
-**How to fix transaction errors:**
-1. Turn off **Auto Withdrawal** in Account Settings.
-2. Delegate to an **active DRep** (or select Abstain / No Confidence).
-3. Re-enable **Auto Withdrawal** if you wish to automatically collect rewards in future transactions.
+To withdraw rewards, delegate to an active DRep or select **Always Abstain** or **Always No Confidence**. To keep rewards in your reward account, you can turn off Auto Withdrawal. For more information, see [Governance Requirement for Reward Withdrawals](/using-eternl/staking/staking-in-eternl.md#important-governance-requirement-for-reward-withdrawals).
 :::
 
 ## Delete Account

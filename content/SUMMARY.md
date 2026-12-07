@@ -9,25 +9,30 @@
     * [Eternl Pro](welcome-to-eternl-v2/eternl-pro.md)
     * [Become a Beta Tester](welcome-to-eternl-v2/beta-extension.md)
 
-* [Getting Started](getting-started/README.md)
-[//]: # (  * [Getting Started With Eternl]&#40;getting-started/getting-started-with-eternl.md&#41;)
-  * [Security & Privacy](getting-started/security-and-privacy/README.md)
-    * [What Is a Seed Phrase?](getting-started/security-and-privacy/what-is-a-seed-phrase.md)
-    * [Security Best Practices](getting-started/security-and-privacy/Security-Best-Practices.md)
-    * [Eternl Guard](getting-started/security-and-privacy/eternl-guard.md)
-  * [Cardano Basics](getting-started/cardano-basics/README.md)
-    * [A Brief Intro to Cardano](getting-started/cardano-basics/a-brief-intro-to-cardano.md)
-    * [Security Basics](getting-started/cardano-basics/security-basics.md)
-    * [How Staking Works](getting-started/cardano-basics/how-staking-works.md)
-    * [DeFi (Decentralized Finance)](getting-started/cardano-basics/defi-decentralized-finance.md)
-    * [DEXes & Marketplaces](getting-started/cardano-basics/dexes-and-marketplaces.md)
-    * [Cardano Addresses](getting-started/cardano-basics/cardano-addresses.md)
-    * [Governance & Project Catalyst](getting-started/cardano-basics/governance-and-catalyst.md)
-    * [Understanding Cardano’s (e)UTxO Model](getting-started/cardano-basics/understanding-cardanos-eutxo-model.md)
-    * [Cardano Timeline](getting-started/cardano-basics/cardano-timeline.md)
+* [Crypto & Cardano Basics](crypto-and-cardano-basics/README.md)
+  * [Security & Privacy](crypto-and-cardano-basics/security-and-privacy/README.md)
+    * [What Is a Seed Phrase?](crypto-and-cardano-basics/security-and-privacy/what-is-a-seed-phrase.md)
+    * [Security Best Practices](crypto-and-cardano-basics/security-and-privacy/Security-Best-Practices.md)
+    * [Eternl Guard](crypto-and-cardano-basics/security-and-privacy/eternl-guard.md)
+  * [Cardano Basics](crypto-and-cardano-basics/cardano-basics/README.md)
+    * [A Brief Intro to Cardano](crypto-and-cardano-basics/cardano-basics/a-brief-intro-to-cardano.md)
+    * [Security Basics](crypto-and-cardano-basics/cardano-basics/security-basics.md)
+    * [How Staking Works](crypto-and-cardano-basics/cardano-basics/how-staking-works.md)
+    * [DeFi (Decentralized Finance)](crypto-and-cardano-basics/cardano-basics/defi-decentralized-finance.md)
+    * [DEXes & Marketplaces](crypto-and-cardano-basics/cardano-basics/dexes-and-marketplaces.md)
+    * [Cardano Addresses](crypto-and-cardano-basics/cardano-basics/cardano-addresses.md)
+    * [Governance & Project Catalyst](crypto-and-cardano-basics/cardano-basics/governance-and-catalyst.md)
+    * [Understanding Cardano’s (e)UTxO Model](crypto-and-cardano-basics/cardano-basics/understanding-cardanos-eutxo-model.md)
+    * [Cardano Timeline](crypto-and-cardano-basics/cardano-basics/cardano-timeline.md)
+  * [Cardano Ecosystem Resources](crypto-and-cardano-basics/cardano-ecosystem-resources.md)
 
 * [Using Eternl](using-eternl/README.md)
     * [UI Overview](using-eternl/ui-overview.md)::/assets/icons/MenuSquare.svg
+    * [Getting Started](using-eternl/getting-started-with-eternl/README.md)::/assets/icons/Book.svg
+      * [Set Up Eternl and Create a Wallet](using-eternl/getting-started-with-eternl/set-up-eternl-and-create-a-wallet.md)::/assets/icons/CreateWallet.svg
+      * [Add an Existing Wallet](using-eternl/getting-started-with-eternl/add-an-existing-wallet.md)::/assets/icons/RestoreWalletOutline.svg
+      * [Receive & Send](using-eternl/getting-started-with-eternl/receive-and-send.md)::/assets/icons/ReceiveAndSend.svg
+      * [Getting Started With Staking](using-eternl/getting-started-with-eternl/getting-started-with-staking.md)::/assets/icons/StakingOutline.svg
     * [Activating Eternl Pro](using-eternl/activating-eternl-pro.md)::/assets/icons/License.svg
     * [Settings](using-eternl/settings/README.md)::/assets/icons/Settings.svg
       * [Account Settings](using-eternl/settings/account-settings.md)::/assets/hugeicons/IconUser.svg
@@ -36,9 +41,9 @@
       * [App Utilities](using-eternl/settings/app-utilities.md)::/assets/hugeicons/IconUtilities.svg
       * [Developer Settings](using-eternl/settings/developer-settings.md)::/assets/icons/TestTube03.svg
     * [Manage Accounts](using-eternl/manage-accounts.md)::/assets/hugeicons/IconUser.svg
+    * [Wallet Backups and Restoration](using-eternl/wallet-backups.md)::/assets/icons/FileDownload.svg
     * [Staking](using-eternl/staking/README.md)::/assets/icons/StakingOutline.svg
       * [Staking in Eternl](using-eternl/staking/staking-in-eternl.md)
-      * [Staking Mechanics](using-eternl/staking/staking-mechanics.md)
       * [Stake Pool Rating](using-eternl/staking/stake-pool-rating.md)
     * [Multi-Sig](using-eternl/multi-sig.md)::/assets/icons/MultiSigGradient.svg
     * [Using the DApp Browser](using-eternl/using-the-dapp-browser.md)::/assets/icons/Globe.svg
@@ -46,7 +51,6 @@
     * [Eternl Hub](using-eternl/eternl-hub.md)::/assets/icons/Connection.svg
     * [DApp Connection Options](using-eternl/dapp-connection-options.md)::/assets/icons/PlugSocket.svg
     * [Understanding Balances](using-eternl/understanding-balances.md)::/assets/icons/Chart.svg
-    * [Eternl and the eUTxO Model](using-eternl/eternl-and-the-eutxo-model.md)::/assets/icons/UTxO.svg
     * [Trezor Passphrase Wallets](using-eternl/trezor-passphrase-wallets.md)::/assets/icons/Access.svg
     * [Media](using-eternl/media.md)::/assets/icons/MusicNote03.svg
 
@@ -64,7 +68,6 @@
     * [DApp Connection Issues](faq-and-troubleshooting/troubleshooting/dapp-connection-issues.md)::/assets/icons/DApp2.svg
     * [Staking & Rewards](faq-and-troubleshooting/troubleshooting/staking-and-rewards.md)::/assets/icons/StakingOutline.svg
     * [MonsterSwap Issues](faq-and-troubleshooting/troubleshooting/monster-swap-issues.md)::/assets/icons/ArrowHorizontal.svg
-    * [Trezor Issues](using-eternl/trezor-passphrase-wallets.md)::/assets/icons/Access.svg
 
 * [For Developers](for-developers/README.md)
     * [DApp Browser Integration](for-developers/dapp-browser-integration.md)

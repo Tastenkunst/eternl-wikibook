@@ -75,6 +75,7 @@ export type CarouselConfig = {
   title: string;
   showSteps: boolean;
   start: number;
+  initial: number;
 };
 
 const SHIKI_THEMES = {
@@ -131,6 +132,25 @@ export function getDocByRoute(routePath: string): DocPage | undefined {
   }
 
   return docsByRoute.get(normalized);
+}
+
+export function getParentNavigation(routePath: string): NavLink[] {
+  const normalized = normalizeRoutePath(routePath === '/home' ? '/' : routePath);
+
+  function findParents(items: NavItem[], parents: NavLink[]): NavLink[] | undefined {
+    for (const item of items) {
+      if (!item.external && item.routePath === normalized) return parents;
+
+      const nextParents = !item.external && item.routePath && item.routePath !== '/'
+        ? [...parents, { title: item.title, routePath: item.routePath }]
+        : parents;
+      const found = findParents(item.children, nextParents);
+      if (found) return found;
+    }
+    return undefined;
+  }
+
+  return findParents(navTree, []) ?? [];
 }
 
 export function getPrevNext(routePath: string): { prev?: NavLink; next?: NavLink } {
@@ -231,6 +251,7 @@ function buildMissingDoc(filePath: string, title: string): DocPage {
 }
 
 function buildSearchIndex(): SearchEntry[] {
+  const parser = new DOMParser();
   return flatNav
     .map((item) => {
       const doc = docsByRoute.get(item.routePath);
@@ -238,7 +259,7 @@ function buildSearchIndex(): SearchEntry[] {
         return null;
       }
       return {
-        title: doc.title,
+        title: parser.parseFromString(doc.title, 'text/html').body.textContent?.replace(/\s+/g, ' ').trim() || item.title,
         routePath: doc.routePath === '/' ? '/home' : doc.routePath,
         text: stripHtml(doc.html)
       };
@@ -628,12 +649,15 @@ function parseCarouselOptions(markerName: string, attributes: string): Omit<Caro
   const titleMatch = attributes.match(/(?:^|\s)title\s*=\s*"([^"]*)"/i);
   const stepsMatch = attributes.match(/(?:^|\s)steps(?:\s*=\s*(true|false))?(?=\s|$)/i);
   const startMatch = attributes.match(/(?:^|\s)start\s*=\s*(\d+)(?=\s|$)/i);
+  const initialMatch = attributes.match(/(?:^|\s)initial\s*=\s*(\d+)(?=\s|$)/i);
   const parsedStart = startMatch ? Number.parseInt(startMatch[1], 10) : 1;
+  const parsedInitial = initialMatch ? Number.parseInt(initialMatch[1], 10) : 1;
 
   return {
     title: titleMatch?.[1]?.trim() || '',
     showSteps: markerName === 'steps' || stepsMatch?.[1]?.toLowerCase() === 'true' || stepsMatch?.[1] === undefined && Boolean(stepsMatch),
-    start: Number.isFinite(parsedStart) ? Math.max(1, parsedStart) : 1
+    start: Number.isFinite(parsedStart) ? Math.max(1, parsedStart) : 1,
+    initial: Number.isFinite(parsedInitial) ? Math.max(1, parsedInitial) : 1
   };
 }
 
@@ -653,7 +677,8 @@ function renderCarouselPlaceholder(
     items,
     title: options?.title || '',
     showSteps: options?.showSteps ?? false,
-    start: options?.start || 1
+    start: options?.start || 1,
+    initial: options?.initial || 1
   };
 
   return `<div class="markdown-carousel-placeholder" data-carousel="${escapeHtml(
