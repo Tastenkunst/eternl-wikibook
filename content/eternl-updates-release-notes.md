@@ -2,7 +2,30 @@
 
 # Releases
 
-## v2.3.4.6 {open}
+## v2.3.5.0 {open}
+
+Released — 07.12.2026  
+(Changes since v2.3.4.6)
+
+### Summary
+
+- Support for the restarted Musashi testnet and more reliable Keystone signing.
+
+### Fixes and improvements
+
+- Update Musashi testnet support for the December network restart. After updating, use Re-sync Wallet on existing Musashi wallets; funds from the previous testnet do not carry over.
+- Improve Keystone QR scanning so a damaged frame does not interrupt an otherwise valid scan, and make signing requests more compact.
+
+### Deployment status
+
+> - ✓ available - eternl.io
+> - ✓ available - beta.eternl.io
+> - ✓ available - Eternl Extension
+> - ✓ available - Eternl Beta
+> - ✓ available - Android app
+> - ✓ available - iOS app
+
+## v2.3.4.6
 
 Released — 04.12.2026  
 (Changes since v2.3.3.1)
@@ -47,7 +70,7 @@ Released — 26.11.2026
 - Improved **transaction-history loading progress** with live download counts.
 - Made **Pro license checks more efficient** especially during startup.
 
-Deployment status
+### Deployment status
 
 > - ✓ available - eternl.io
 > - ✓ available - beta.eternl.io
