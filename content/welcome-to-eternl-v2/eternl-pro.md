@@ -40,7 +40,7 @@ Eternl Pro licenses are applied to the currently selected **Entity** and support
 Eternl Pro unlocks an extensive suite of advanced tools across the application:
 
 * **Eternl Analytics:** Explore your portfolio, Cardano market data, tokens, and wallet activity with Portfolio, Discover, Token Analytics, Wallet Profiler, and Multichart.
-* **Eternl Hub:** Pair Eternl instances to share wallets and settings and request remote signatures. The instance creating the pairing code needs Pro; the joining instance does not.
+* **Eternl Hub:** Pair Eternl instances to share wallets and settings and request remote signatures.
 * **Multi-sig Wallets:** Creation of both simple and advanced Multi-sig wallets, as well as importing existing Multi-sig wallets.
 * **Governance Tools:** Voting, proposal creation, DRep registration, and metadata pinning for active governance participants.
 * **Developer & Power-User Tools:**
