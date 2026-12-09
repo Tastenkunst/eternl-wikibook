@@ -134,6 +134,32 @@ Pairing connects two Eternl instances. One instance initiates the pairing by gen
 
 After pairing, the shared wallets or accounts become available on the receiving instance. The pairing can be reviewed and managed in the **Connections** tab.
 
+## Sign on Another Device
+
+Eternl Hub lets you prepare a transaction on one instance and request a signature from a paired instance.
+
+Before you begin, make sure the wallet is available on both instances, Eternl Hub is enabled, and the instances are [paired](#pair-two-eternl-instances) and online. The signing instance must be able to sign with the wallet. For a hardware wallet, the device must be available to the signing instance.
+
+1. On the instance where you want to prepare the transaction, select the account, open **Send**, and prepare the transaction.
+2. Click **Sign Now** to open the signing window.
+3. Click **Sign with HUB**.
+4. In the Sign on Another Device window, select the paired instance that can sign for the wallet.
+5. The signing window opens automatically on the selected instance. Review the transaction and **Sign** it using the wallet's spending password or hardware wallet.
+
+The signing request does not transfer your private keys to the requesting instance. You can cancel a pending request with **Cancel request**.
+
+[[carousel title="" steps=false]]
+### "Sign with HUB" option
+![Eternl Hub - Sign with HUB](/assets/pictures/hub_sign_0.jpg)
+
+### Select a paired instance to request a signature
+![Eternl Hub - Sign with HUB](/assets/pictures/hub_sign_1.jpg)
+
+### Option to cancel the signing request
+![Eternl Hub - Sign with HUB](/assets/pictures/hub_sign_2.jpg)
+
+[[/carousel]]
+
 ## Connect a DApp
 
 Eternl Hub can connect a dApp running in another browser or on another device. The exact workflow depends on the dApp. Eternl provides the **Connect DApp** and **Join** areas for code-based connections, so follow the instructions shown by the dApp.

@@ -6,7 +6,7 @@ Wiki TODO
 
 
 - Eternl Hub
-    - tx signing on another device
+    - Verify the Sign on Another Device instructions with two paired instances, including the signing and submission flow.
 
 - Governance
     - Create an article about the Governance page, including browsing DReps, their details, and voting history. Link to it from the DRep selection instructions in Getting Started with Staking.
