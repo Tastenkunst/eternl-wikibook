@@ -9,7 +9,7 @@ Wiki TODO
     - Verify the Sign on Another Device instructions with two paired instances, including the signing and submission flow.
 
 - Governance
-    - Create an article about the Governance page, including browsing DReps, their details, and voting history. Link to it from the DRep selection instructions in Getting Started with Staking.
+    - Consider extending the Governance article with functions for registered DReps once they can be verified.
 
 - DApp articles
     - Review DApp Connection Options and Using the DApp Browser against the current app, including connection steps, fees, and security descriptions. Consider how to reduce overlap between the articles.

@@ -94,7 +94,7 @@ ADA holders can participate in governance by delegating their voting power to a 
 
 To withdraw rewards, your account also needs a governance delegation. In Eternl, you can delegate to an active DRep or choose **Always Abstain** or **Always No Confidence**. Rewards can continue to accumulate before you make this choice.
 
-You can change your governance delegation at any time on the **Governance** page. Doing so requires an on-chain transaction, which incurs a network fee.
+You can change your governance delegation at any time on the **Governance** page. Doing so requires an on-chain transaction, which incurs a network fee. For instructions, see [Governance in Eternl](/using-eternl/governance.md#delegate-to-a-drep).
 
 Eternl's **Auto Withdrawal** is enabled by default. When possible, it includes available rewards in another transaction from the account, which can reduce the total fees compared with a separate withdrawal. If the account has no governance delegation or its DRep is inactive, Eternl may prepare an additional governance delegation transaction with **Always Abstain** selected. You can change that choice before signing. Auto Withdrawal can be changed in Account Settings. For more details, see [Auto Withdrawal](/using-eternl/staking/staking-in-eternl.md#auto-withdrawal).
 

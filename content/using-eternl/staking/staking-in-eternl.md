@@ -125,7 +125,7 @@ The built-in options allow reward withdrawals without selecting a DRep.
 Eternl checks whether the selected DRep is active when preparing a withdrawal. If the DRep is inactive, delegate to an active DRep or choose one of the built-in voting options to withdraw rewards.
 
 :::success
-You can change your governance delegation at any time on the **Governance** page. Doing so requires an on-chain transaction, which incurs a network fee.
+You can change your governance delegation at any time on the **Governance** page. Doing so requires an on-chain transaction, which incurs a network fee. For instructions, see [Governance in Eternl](/using-eternl/governance.md#delegate-to-a-drep).
 :::
 
 ***
