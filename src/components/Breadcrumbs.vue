@@ -72,7 +72,7 @@ onBeforeUnmount(() => {
   min-width: 0;
   margin-bottom: 0.6rem;
   overflow: hidden;
-  color: color-mix(in srgb, var(--color-text) 70%, transparent);
+  color: color-mix(in srgb, var(--color-text) 50%, var(--color-border));
   font-size: 0.875rem;
 }
 .breadcrumbs ol {
@@ -90,14 +90,16 @@ onBeforeUnmount(() => {
 }
 .breadcrumbs-separator {
   margin: 0 0.55rem;
-  opacity: 0.65;
 }
 .breadcrumbs a {
   color: inherit;
   text-decoration: none;
 }
 .breadcrumbs a:hover {
-  color: var(--color-text);
+  color: color-mix(in srgb, var(--color-text) 60%, var(--color-border));
+}
+:global(html.light) .breadcrumbs a:hover {
+  color: color-mix(in srgb, var(--color-text) 65%, var(--color-border));
 }
 .breadcrumbs a:focus-visible {
   outline: 2px solid currentColor;
@@ -108,6 +110,11 @@ onBeforeUnmount(() => {
   .breadcrumbs {
     position: relative;
     top: -0.75rem;
+  }
+}
+@media (min-width: 901px) {
+  .breadcrumbs {
+    margin-bottom: 0.1rem;
   }
 }
 </style>
