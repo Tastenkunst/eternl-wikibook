@@ -21,8 +21,8 @@ The wallet spending password is used to authorize sensitive actions in Eternl:
 * It is required when sending funds or interacting with supported dApps.
 * You can update it at any time from this section.
 
-:::warning
-Losing this password does **not** mean your funds are lost, but you will need to recover the wallet to set it up again. 
+:::info
+If you forget your spending password, you can reset it using your seed phrase. In this section, click **Verify with recovery phrase** and enter your seed phrase to set a new password.
 :::
 
 ## Wallet Icon
