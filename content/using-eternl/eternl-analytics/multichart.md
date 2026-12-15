@@ -6,7 +6,7 @@ description: Multichart in Eternl shows the price charts of up to six Cardano to
 
 The Multichart tab shows the price charts of several Cardano tokens side by side: two columns on large screens, one column on small screens.
 
-To open it, click **Eternl Analytics** in the Sidebar and select the **Multichart** tab. It is available on Cardano mainnet.
+To open it, click **Eternl Analytics** in the Sidebar and select the **Multichart** tab.
 
 ![Eternl Analytics - Multichart Tab](/assets/pictures/eternl_analytics_multichart.jpg)
 

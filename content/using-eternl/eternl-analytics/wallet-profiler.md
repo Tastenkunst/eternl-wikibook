@@ -4,9 +4,9 @@ description: The Wallet Profiler in Eternl shows the holdings, liquidity positio
 
 # Wallet Profiler
 
-The Wallet Profiler makes the public on-chain data of any Cardano wallet readable. Balances and trades are permanently visible on the blockchain; this tool presents them in a structured way, so you can look at large holders, market makers, or trading patterns without a block explorer.
+The Wallet Profiler shows the holdings, liquidity positions, and trades of any Cardano wallet. This data is public on the blockchain; the Wallet Profiler presents it in a readable form, so you do not need a block explorer.
 
-To open it, click **Eternl Analytics** in the Sidebar and select the **Wallet Profiler** tab. It is available on Cardano mainnet.
+To open it, click **Eternl Analytics** in the Sidebar and select the **Wallet Profiler** tab.
 
 ![Eternl Analytics - Wallet Profiler Tab](/assets/pictures/eternl_analytics_wallet_profiler.jpg)
 

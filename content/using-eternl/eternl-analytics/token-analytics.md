@@ -4,7 +4,7 @@ description: Token Analytics in Eternl shows a token's price chart, market figur
 
 # Token Analytics
 
-Token Analytics is the detail view of a single token: its price and market figures, a price chart, recent trades, holders, and liquidity pools. It is available on Cardano mainnet.
+Token Analytics is the detail view of a single token: its price and market figures, a price chart, recent trades, holders, and liquidity pools.
 
 ![Eternl Analytics - Token Analytics](/assets/pictures/eternl_analytics_token_analytics_price.jpg)
 

@@ -6,7 +6,7 @@ description: The Portfolio tab in Eternl shows the value of your selected accoun
 
 The Portfolio tab shows the value of the **selected account** over time, alongside a breakdown of the assets it holds. It always covers one account; switch accounts in the Wallet List to see another one.
 
-To open it, click **Portfolio** in the Sidebar, or open [Eternl Analytics](README.md) and select the **Portfolio** tab. It is available on Cardano mainnet.
+To open it, click **Portfolio** in the Sidebar.
 
 ![Eternl Analytics - Portfolio Tab](/assets/pictures/eternl_analytics_portfolio.jpg)
 

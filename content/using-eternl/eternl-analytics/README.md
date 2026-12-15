@@ -13,7 +13,7 @@ The Eternl Analytics suite provides insights into your portfolio, Cardano market
 * **[Multichart](multichart.md):** The price charts of several tokens side by side.
 
 :::info
-Eternl Analytics is available on **Cardano mainnet**. On test networks, the Analytics entries are not shown in the Sidebar.
+Eternl Analytics is only available on **Cardano mainnet**. On test networks, its entries are not shown in the Sidebar.
 :::
 
 There are two entries in the Sidebar:

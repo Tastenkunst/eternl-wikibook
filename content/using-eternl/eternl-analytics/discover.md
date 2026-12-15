@@ -6,7 +6,7 @@ description: The Discover tab in Eternl shows Cardano market figures, a sortable
 
 The Discover tab is a market overview. It shows key figures for the Cardano ecosystem, a leaderboard of tracked tokens, and a leaderboard of decentralized exchanges (DEXes). The figures are loaded when you open the tab.
 
-To open it, click **Eternl Analytics** in the Sidebar. It is available on Cardano mainnet.
+To open it, click **Eternl Analytics** in the Sidebar.
 
 ![Eternl Analytics - Discover Tab](/assets/pictures/eternl_analytics_discover.jpg)
 
