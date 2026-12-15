@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "vite-ssg build",
     "preview": "vite preview"
   },
   "dependencies": {
@@ -24,10 +24,12 @@
   "devDependencies": {
     "@tailwindcss/vite": "4.2.4",
     "@types/node": "22.19.17",
+    "@unhead/vue": "3.5.5",
     "@vitejs/plugin-vue": "5.2.4",
     "tailwindcss": "4.2.4",
     "typescript": "5.9.3",
-    "vite": "5.4.21"
+    "vite": "6.4.6",
+    "vite-ssg": "29.1.0"
   },
   "engines": {
     "node": ">=24.0.0 <25.0.0",

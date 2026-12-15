@@ -9,6 +9,7 @@ import {
   watch
 }                             from 'vue';
 import { useRoute }           from 'vue-router';
+import { useHead }            from '@unhead/vue';
 
 import mediumZoom             from 'medium-zoom';
 
@@ -17,8 +18,11 @@ import {
   getDocByRoute,
   getParentNavigation,
   getPrevNext,
+  plainTextExcerpt,
+  plainTextTitle,
   resolveNavigationLink
 }                             from '@/lib/content';
+import { SITE_NAME, SITE_URL } from '@/lib/site';
 
 import Toc                    from '@/components/Toc.vue';
 import NavGrid                from '@/components/NavGrid.vue';
@@ -31,6 +35,40 @@ const doc = computed(() => getDocByRoute(routePath.value));
 const parentNavigation = computed(() => getParentNavigation(routePath.value));
 const prevNext = computed(() => getPrevNext(routePath.value));
 const isDark = ref(false);
+
+// Per-page <title>, description and canonical link. These end up in the
+// pre-rendered HTML, which is what search engines and link previews read.
+const pageTitle = computed(() => {
+  if (!doc.value) return `Page not found | ${SITE_NAME}`;
+  const title = plainTextTitle(doc.value.title);
+  return doc.value.routePath === '/' || !title ? SITE_NAME : `${title} | ${SITE_NAME}`;
+});
+const pageDescription = computed(() => {
+  if (!doc.value) return '';
+  return doc.value.description
+    || plainTextExcerpt(doc.value.html)
+    || `${plainTextTitle(doc.value.title)}: articles in the ${SITE_NAME}.`;
+});
+const canonicalUrl = computed(() => {
+  const path = doc.value?.routePath ?? routePath.value;
+  return path === '/' ? `${SITE_URL}/` : `${SITE_URL}${path}`;
+});
+
+useHead({
+  title: pageTitle,
+  meta: () => doc.value
+    ? [
+        { name: 'description', content: pageDescription.value },
+        { property: 'og:type', content: 'article' },
+        { property: 'og:site_name', content: SITE_NAME },
+        { property: 'og:title', content: pageTitle.value },
+        { property: 'og:description', content: pageDescription.value },
+        { property: 'og:url', content: canonicalUrl.value },
+        { name: 'twitter:card', content: 'summary' }
+      ]
+    : [{ name: 'robots', content: 'noindex' }],
+  link: () => doc.value ? [{ rel: 'canonical', href: canonicalUrl.value }] : []
+});
 
 const chevronSvg = '<svg class="doc-section-chevron" viewBox="0 0 24 24" fill="none" width="25px" height="25px"><path d="M18 9.00005C18 9.00005 13.5811 15 12 15C10.4188 15 6 9 6 9" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></svg>'
 
@@ -324,6 +362,8 @@ onBeforeUnmount(() => {
 });
 
 watch(() => doc.value?.html, async () => {
+  // Carousels and image zoom only exist in the browser.
+  if (import.meta.env.SSR) return;
   await nextTick();
   await initStepsCarousels();
   initZoom();

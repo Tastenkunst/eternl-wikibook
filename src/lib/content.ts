@@ -250,7 +250,6 @@ function buildMissingDoc(filePath: string, title: string): DocPage {
 }
 
 function buildSearchIndex(): SearchEntry[] {
-  const parser = new DOMParser();
   return flatNav
     .map((item) => {
       const doc = docsByRoute.get(item.routePath);
@@ -258,12 +257,43 @@ function buildSearchIndex(): SearchEntry[] {
         return null;
       }
       return {
-        title: parser.parseFromString(doc.title, 'text/html').body.textContent?.replace(/\s+/g, ' ').trim() || item.title,
+        title: plainTextTitle(doc.title) || item.title,
         routePath: doc.routePath === '/' ? '/home' : doc.routePath,
         text: stripHtml(doc.html)
       };
     })
     .filter((entry): entry is SearchEntry => entry !== null);
+}
+
+/** Page titles are stored as HTML (they may hold icons). Returns the text only. */
+export function plainTextTitle(titleHtml: string): string {
+  return decodeHtmlEntities(stripHtml(titleHtml));
+}
+
+/** Short plain-text summary of a page body, for the meta description. */
+export function plainTextExcerpt(html: string, maxLength = 160): string {
+  const text = decodeHtmlEntities(
+    stripHtml(
+      html
+        .replace(/\[\[custom-nav\]\][\s\S]*?\[\[\/custom-nav\]\]/g, ' ')
+        .replace(/\[\[[^\]]*\]\]/g, ' ')
+        .replace(/<(h[1-6]|figcaption|summary)\b[\s\S]*?<\/\1>/gi, ' ')
+    )
+  );
+  if (text.length <= maxLength) {
+    return text;
+  }
+  const cut = text.slice(0, maxLength);
+  return `${cut.slice(0, Math.max(cut.lastIndexOf(' '), 1))}…`;
+}
+
+function decodeHtmlEntities(value: string): string {
+  return value
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;/g, "'")
+    .replace(/&amp;/g, '&');
 }
 
 function buildDocPage(filePath: string, raw: string, fallbackTitle: string): DocPage {
@@ -1045,12 +1075,19 @@ export function resolveNavigationLink(title: string, href: string, trailingText?
   };
 }
 
-export async function initWiki() {
-  await initShiki();
+let wikiReady: Promise<void> | null = null;
 
-  hydrateNav(navTree);
+// Safe to call more than once: the pre-render build calls it for every page.
+export function initWiki(): Promise<void> {
+  wikiReady ??= (async () => {
+    await initShiki();
 
-  searchIndex = buildSearchIndex();
+    hydrateNav(navTree);
+
+    searchIndex = buildSearchIndex();
+  })();
+
+  return wikiReady;
 }
 
 export {

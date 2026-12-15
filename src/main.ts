@@ -1,17 +1,26 @@
-import { createApp }          from 'vue';
+import { ViteSSG }            from 'vite-ssg';
 import App                    from './App.vue';
-import router                 from './router';
-import { initWiki }           from './lib/content'
+import { routes, scrollBehavior } from './router';
+import { initWiki, flatNav }  from './lib/content'
 import './styles.css';
 
-// createApp(App).use(router).mount('#app');
+// In the browser this hydrates the pre-rendered page. During `npm run build`
+// vite-ssg calls it once per page to render the static HTML.
+export const createApp = ViteSSG(
+  App,
+  { routes, scrollBehavior },
+  async () => {
+    await initWiki();
+  }
+);
 
-async function start() {
+// The router only has a catch-all route, so tell vite-ssg which pages exist:
+// every page listed in content/SUMMARY.md, plus the "Page not found" page.
+export async function includedRoutes(): Promise<string[]> {
   await initWiki();
 
-  const app = createApp(App).use(router);
+  const paths = new Set(flatNav.map((item) => item.routePath));
+  paths.add('/404');
 
-  app.mount('#app')
+  return [...paths];
 }
-
-start();
