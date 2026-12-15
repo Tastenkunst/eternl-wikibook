@@ -33,7 +33,6 @@
       * [Add an Existing Wallet](using-eternl/getting-started-with-eternl/add-an-existing-wallet.md)::/assets/icons/RestoreWalletOutline.svg
       * [Receive & Send](using-eternl/getting-started-with-eternl/receive-and-send.md)::/assets/icons/ReceiveAndSend.svg
       * [Getting Started With Staking](using-eternl/getting-started-with-eternl/getting-started-with-staking.md)::/assets/icons/StakingOutline.svg
-    * [Activating Eternl Pro](using-eternl/activating-eternl-pro.md)::/assets/icons/License.svg
     * [Settings](using-eternl/settings/README.md)::/assets/icons/Settings.svg
       * [Account Settings](using-eternl/settings/account-settings.md)::/assets/hugeicons/IconUser.svg
       * [Wallet Settings](using-eternl/settings/wallet-settings.md)::/assets/icons/Wallet01.svg
