@@ -62,7 +62,7 @@ Add, delete, and edit Address Book entries to easily manage saved recipient addr
 Enable or disable **Eternl Hub** to pair multiple Eternl instances, sync wallets, and sign transactions remotely.
 
 **Main Features:**
-* **Pair Wallet:** Share a pairing code or QR code to sync wallets across devices (includes Temporary Mode for Pro users).
+* **Pair Wallet:** Share a pairing code or QR code to sync wallets across devices.
 * **Connect DApp:** Generate connection codes to link dApps remotely.
 * **Join:** Connect to another Eternl instance or dApp by entering a code or scanning a QR code.
 * **Connections:** View and manage all actively paired instances and connected dApps.

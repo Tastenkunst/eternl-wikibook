@@ -1,6 +1,5 @@
 import MarkdownIt             from 'markdown-it';
 import type Token             from 'markdown-it/lib/token.mjs';
-import type StateInline       from 'markdown-it/lib/rules_inline/state_inline.mjs';
 import markdownItAnchor       from 'markdown-it-anchor';
 import markdownItContainer    from 'markdown-it-container';
 import markdownItFootnote     from 'markdown-it-footnote';
@@ -503,110 +502,7 @@ function createMarkdownRenderer(filePath: string): MarkdownIt {
   md.renderer.rules.table_open = () => '<div class="table-wrapper"><table>';
   md.renderer.rules.table_close = () => '</table></div>';
 
-  md.inline.ruler.before('link', 'pro_button', (state: StateInline, silent: boolean) => {
-    const marker = '[[ProButton]]';
-    if (!state.src.startsWith(marker, state.pos)) {
-      return false;
-    }
-
-    let end = state.pos + marker.length;
-    let href: string | undefined;
-
-    if (state.src[end] === '(') {
-      const closingParenthesis = findProButtonLinkEnd(state.src, end + 1);
-      if (closingParenthesis === -1) {
-        return false;
-      }
-
-      href = state.src
-        .slice(end + 1, closingParenthesis)
-        .trim()
-        .replace(/\\([\\()])/g, '$1');
-      end = closingParenthesis + 1;
-    }
-
-    if (!silent) {
-      const token = state.push('pro_button', 'span', 0);
-      if (href) {
-        token.attrSet('href', href);
-      }
-    }
-
-    state.pos = end;
-    return true;
-  });
-
-  md.renderer.rules.pro_button = (tokens, idx) => {
-    return renderProButtonPlaceholder(tokens[idx].attrGet('href') ?? undefined);
-  };
-
   return md;
-}
-
-function renderProButtonPlaceholder(href: string | undefined): string {
-  const attributes: Record<string, string> = {};
-  if (href) {
-    const resolved = resolveProButtonHref(href);
-    attributes.href = resolved.resolved;
-    if (resolved.external) {
-      attributes.target = '_blank';
-    }
-  }
-
-  const dataAttributes = Object.entries(attributes)
-    .map(([name, value]) => ` data-pro-button-${name}="${escapeHtml(value)}"`)
-    .join('');
-
-  return `<span class="markdown-pro-button" data-eternl-pro-button${dataAttributes}></span>`;
-}
-
-function resolveProButtonHref(href: string): { resolved: string; external: boolean } {
-  if (href.startsWith('#')) {
-    return { resolved: href, external: false };
-  }
-  if (/^(https?:|mailto:|tel:)/.test(href)) {
-    return { resolved: href, external: true };
-  }
-
-  const [pathPart, hash] = href.split('#');
-  if (!pathPart) {
-    return { resolved: href, external: false };
-  }
-
-  const absolutePath = pathPart
-    .replace(/^\/+/, '')
-    .replace(/^\.\//, '');
-  const routePath = absolutePath.endsWith('.md')
-    ? toRoutePath(absolutePath)
-    : `/${absolutePath}`;
-  const resolved = hash ? `${routePath}#${hash}` : routePath;
-
-  return { resolved, external: false };
-}
-
-function findProButtonLinkEnd(source: string, start: number): number {
-  let nesting = 0;
-
-  for (let index = start; index < source.length; index += 1) {
-    const character = source[index];
-    if (character === '\\') {
-      index += 1;
-      continue;
-    }
-    if (character === '(') {
-      nesting += 1;
-      continue;
-    }
-    if (character !== ')') {
-      continue;
-    }
-    if (nesting === 0) {
-      return index;
-    }
-    nesting -= 1;
-  }
-
-  return -1;
 }
 
 function preprocessGitbook(content: string): string {
@@ -892,7 +788,6 @@ function buildToc(tokens: Token[], md: MarkdownIt): TocItem[] {
           md.options,
           {}
         )
-          .replace(/\[\[ProButton\]\](?:\([^)]*\))?/g, '')
           .replace(/<img[^>]*>/gi, '')
           .replace(/[*_~`]/g, '')
           .trim(),

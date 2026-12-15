@@ -4,15 +4,15 @@ description: Major enhencements & additions in v2
 
 ## What´s New in v2.1 {open}
 
-* Eternl Pro [[ProButton]](welcome-to-eternl-v2/eternl-pro.md)
+* [Eternl Pro](eternl-pro.md) (its features are free for everyone since 14 December 2026)
 * Global Search
 * Redesigned Send Page with new possibilities
 * Entities - to organize your wallets
 * Themes
-* Eternl Hub [[ProButton]](welcome-to-eternl-v2/eternl-pro.md)
-* Bridges - USDCx to Ethereum [[ProButton]](welcome-to-eternl-v2/eternl-pro.md)
-* Improved Developer Tools [[ProButton]](welcome-to-eternl-v2/eternl-pro.md)
-* Advanced Governance Tools [[ProButton]](welcome-to-eternl-v2/eternl-pro.md)
+* Eternl Hub
+* Bridges - USDCx to Ethereum
+* Improved Developer Tools
+* Advanced Governance Tools
 
 
 ## What’s New in v2.0 {open}

@@ -21,7 +21,6 @@ The Top Bar contains:
 - current epoch and time remaining
 - notification center
 - Eternl Hub status
-- Eternl Pro
 - entity management
 - three-dot menu
 
@@ -34,13 +33,9 @@ Below the Eternl logo, the current version number is displayed. If you encounter
 ![Top Bar - Version Info](/assets/pictures/ui_overview-top_bar-version-0.jpg)
 [[/carousel]]
 
-### Global Search [[ProButton]](/welcome-to-eternl-v2/eternl-pro.md)
+### Global Search
 
 Global Search is a full-text search across your Eternl instance. It can find wallets, accounts, transactions, assets (FTs and NFTs), address book entries, UTxOs, stake pools, dApps, DReps, governance proposals, swap tokens, and settings.
-
-:::info
-Global Search requires an active Eternl Pro subscription.
-:::
 
 Click the search field, then select the cog icon to open Search Settings. There, you can, for example, limit results to a category or to the currently selected wallet.
 
@@ -53,22 +48,6 @@ Click the search field, then select the cog icon to open Search Settings. There,
 
 ### Global Search: Search Settings
 ![Top Bar - Global Search](/assets/pictures/ui_overview-top_bar-search-2.jpg)
-[[/carousel]]
-
-
-### Eternl Pro
-
-If Eternl Pro is not active for the current entity, a **Pro** button is displayed in the Top Bar. Click it to open the Eternl Pro page, where you can activate an existing Eternl Pro license or purchase one.
-
-:::info
-Every Eternl Pro subscription helps fund the ongoing maintenance, operation, and development of Eternl.
-:::
-
-If Eternl Pro is active for the current entity, the Pro badge is shown next to its name in the Top Bar.
-
-[[carousel title="Top Bar - Eternl Pro" steps=false]]
-###
-![Top Bar - Eternl Pro](/assets/pictures/ui_overview-top_bar-pro-0.jpg)
 [[/carousel]]
 
 ### Current ADA Price

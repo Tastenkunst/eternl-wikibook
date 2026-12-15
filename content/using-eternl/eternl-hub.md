@@ -1,10 +1,6 @@
-# Eternl Hub [[ProButton]](welcome-to-eternl-v2/eternl-pro.md)
+# Eternl Hub
 
 **Eternl Hub** connects Eternl instances on different devices. It lets you share selected wallets and accounts with another Eternl instance, request remote transaction signing, and connect dApps through a Remote Connect code.
-
-:::info
-Creating or joining a wallet-to-wallet pairing through the **Pair Wallet** and **Join** tabs requires **[Eternl Pro](../welcome-to-eternl-v2/eternl-pro.md)** on both instances.
-:::
 
 ## General {open}
 

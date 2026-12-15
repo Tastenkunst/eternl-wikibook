@@ -66,13 +66,6 @@ syntax to insert pictures:
 <figure><img src="/assets/pictures/Settings_WalletSettings.png" alt=""><figcaption></figcaption></figure>
 
 
-ProButton:
-
-[[ProButton]]
-[[ProButton]](using-eternl/settings/account-settings.md)
-
-
-
 syntax for callout boxes:
 
 :::tip   			info geht auch. identisches styling. Acgtung: zeilenumbruch danach erforderlich!

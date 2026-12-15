@@ -22,7 +22,6 @@ import {
 
 import Toc                    from '@/components/Toc.vue';
 import NavGrid                from '@/components/NavGrid.vue';
-import ProButton              from '@/components/ProButton.vue';
 import StepsCarousel          from '@/components/StepsCarousel.vue';
 import Breadcrumbs            from '@/components/Breadcrumbs.vue';
 
@@ -227,19 +226,10 @@ function handleHashChange() {
 }
 
 let zoomInstance: any = null;
-const mountedProButtons: Array<{
-  host: HTMLElement;
-  app: ReturnType<typeof createApp>;
-}> = [];
 const mountedStepsCarousels: Array<{
   host: HTMLElement;
   app: ReturnType<typeof createApp>;
 }> = [];
-
-function cleanupProButtons() {
-  mountedProButtons.forEach(({ app }) => app.unmount());
-  mountedProButtons.length = 0;
-}
 
 function cleanupStepsCarousels() {
   mountedStepsCarousels.forEach(({ app }) => app.unmount());
@@ -264,31 +254,6 @@ async function initStepsCarousels() {
     } catch (error) {
       console.warn('Could not initialize a carousel.', error);
     }
-  });
-}
-
-async function initProButtons() {
-  cleanupProButtons();
-
-  if (typeof document === 'undefined') {
-    return;
-  }
-
-  await nextTick();
-
-  document.querySelectorAll<HTMLElement>('[data-eternl-pro-button]').forEach((host) => {
-    const props: Record<string, string> = {};
-
-    for (const name of ['label', 'size', 'href', 'target', 'title']) {
-      const value = host.dataset[`proButton${name[0].toUpperCase()}${name.slice(1)}`];
-      if (value !== undefined) {
-        props[name] = value;
-      }
-    }
-
-    const app = createApp(ProButton, props);
-    app.mount(host);
-    mountedProButtons.push({ host, app });
   });
 }
 
@@ -351,7 +316,6 @@ onMounted(() => {
 
 onBeforeUnmount(() => {
   themeObserver?.disconnect();
-  cleanupProButtons();
   cleanupStepsCarousels();
 
   window.removeEventListener('hashchange', handleHashChange);
@@ -363,7 +327,6 @@ watch(() => doc.value?.html, async () => {
   await nextTick();
   await initStepsCarousels();
   initZoom();
-  await initProButtons();
 }, { immediate: true });
 
 function wrapSections(html: string): string {

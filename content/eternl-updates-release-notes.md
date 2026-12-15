@@ -2,6 +2,10 @@
 
 # Releases
 
+:::info
+**14 December 2026:** All Eternl Pro features are free for everyone, on v2.3.4.3 or later. See [Eternl Pro](/welcome-to-eternl-v2/eternl-pro.md).
+:::
+
 ## v2.3.5.0 {open}
 
 Released — 07.12.2026  

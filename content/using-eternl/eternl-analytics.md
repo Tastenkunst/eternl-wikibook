@@ -1,10 +1,6 @@
-# Eternl Analytics [[ProButton]]
+# Eternl Analytics
 
 The Eternl Analytics suite combines four main areas — Portfolio, Discover, Wallet Profiler, and Multichart — with Token Analytics available from the Discover leaderboard. Together, these tools provide insights into Cardano market data, token activity, wallet activity, and portfolio performance.
-
-:::info
-Only available for Eternl Pro users.
-:::
 
 ## Portfolio {open}
 The Portfolio tab provides an overview of the selected account's total value over time, alongside a breakdown of held assets.

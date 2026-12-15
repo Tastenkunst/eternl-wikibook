@@ -1,4 +1,4 @@
-# Eternl Hub [[ProButton]](welcome-to-eternl-v2/eternl-pro.md)
+# Eternl Hub
 
 The **Eternl Hub** is a secure connection layer that allows you to pair multiple Eternl instances across devices, perform remote transaction signing, and connect dApps without sharing private keys or recovery phrases.
 
@@ -20,7 +20,7 @@ This enables seamless **remote signing**, temporary wallet sharing, and cross-de
 
 * **Remote Signing:** Initiate a transaction on a secondary device (e.g., mobile) and sign it securely on your primary device or hardware wallet without moving keys.
 * **Seedless Multi-Device Access:** Share read/spend access with other devices without exporting JSON backups.
-* **Temporary & Permanent Sharing Modes** [[ProButton]](welcome-to-eternl-v2/eternl-pro.md): Choose whether shared wallets remain temporarily synced or are permanently added to the paired device.
+* **Temporary & Permanent Sharing Modes**: Choose whether shared wallets remain temporarily synced or are permanently added to the paired device.
 * **Centralized dApp Remote Connection:** Connect dApps on one device while processing transactions securely through another paired Eternl instance.
 
 ---
@@ -57,7 +57,7 @@ The **Pair Wallet** tab generates a short-lived 6-digit pairing code and QR code
 
 * **Code & QR Expiry:** Codes refresh every 30 seconds for security.
 * **Wallets to Share:** Select specific wallets and accounts you want to make available on the paired device.
-* **Sharing Mode Toggle [[ProButton]](welcome-to-eternl-v2/eternl-pro.md):**
+* **Sharing Mode Toggle:**
     * **Temporary Mode (Switch OFF):** Shared accounts are available as temporary wallets. Paired devices cannot export them, and revoking sharing automatically removes the wallets from the paired device.
     * **Full Sync Mode (Switch ON):** Wallets will persist on the paired device even if you revoke sharing. This action cannot be undone remotely.
 
