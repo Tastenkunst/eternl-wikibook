@@ -14,7 +14,7 @@ If your app still shows Pro buttons or asks for a Pro license, update Eternl to 
 
 ## Features Now Included for Everyone {open}
 
-* **[Eternl Analytics](/using-eternl/eternl-analytics.md):** Explore your portfolio, Cardano market data, tokens, and wallet activity with Portfolio, Discover, Token Analytics, Wallet Profiler, and Multichart.
+* **[Eternl Analytics](/using-eternl/eternl-analytics/README.md):** Explore your portfolio, Cardano market data, tokens, and wallet activity with Portfolio, Discover, Token Analytics, Wallet Profiler, and Multichart.
 * **[Eternl Hub](/using-eternl/eternl-hub.md):** Pair Eternl instances to share wallets and settings and request remote signatures.
 * **[Multi-sig Wallets](/using-eternl/multi-sig.md):** Create simple and advanced Multi-sig wallets, and import existing Multi-sig wallets.
 * **[Governance Tools](/using-eternl/governance.md):** Voting, proposal creation, DRep registration, and metadata pinning for active governance participants.

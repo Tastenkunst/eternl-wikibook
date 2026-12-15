@@ -47,7 +47,12 @@
     * [Governance](using-eternl/governance.md)::/assets/icons/Voting.svg
     * [Multi-Sig](using-eternl/multi-sig.md)::/assets/icons/MultiSigGradient.svg
     * [Using the DApp Browser](using-eternl/using-the-dapp-browser.md)::/assets/icons/Globe.svg
-    * [Eternl Analytics](using-eternl/eternl-analytics.md)::/assets/hugeicons/IconAnalyticsUp.svg
+    * [Eternl Analytics](using-eternl/eternl-analytics/README.md)::/assets/hugeicons/IconAnalyticsUp.svg
+      * [Portfolio](using-eternl/eternl-analytics/portfolio.md)::/assets/icons/Chart.svg
+      * [Discover](using-eternl/eternl-analytics/discover.md)::/assets/icons/Magnify.svg
+      * [Token Analytics](using-eternl/eternl-analytics/token-analytics.md)::/assets/hugeicons/IconAnalyticsUp.svg
+      * [Wallet Profiler](using-eternl/eternl-analytics/wallet-profiler.md)::/assets/icons/Wallet01.svg
+      * [Multichart](using-eternl/eternl-analytics/multichart.md)::/assets/icons/Modules.svg
     * [Eternl Hub](using-eternl/eternl-hub.md)::/assets/icons/Connection.svg
     * [DApp Connection Options](using-eternl/dapp-connection-options.md)::/assets/icons/PlugSocket.svg
     * [Understanding Balances](using-eternl/understanding-balances.md)::/assets/icons/Chart.svg

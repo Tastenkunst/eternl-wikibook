@@ -17,7 +17,7 @@ disableH2Collapse: true
 
 [[custom-nav]]
 <!-- * * [Eternl Release Notes](eternl-updates-release-notes.md)::/assets/icons/InformationCircle.svg -->
-* [Eternl Analytics](using-eternl/eternl-analytics.md)::/assets/hugeicons/IconAnalyticsUp.svg
+* [Eternl Analytics](using-eternl/eternl-analytics/README.md)::/assets/hugeicons/IconAnalyticsUp.svg
 * [Eternl Release Notes](eternl-updates-release-notes.md)::/assets/icons/Notebook.svg
 * [FAQ & Troubleshooting](faq-and-troubleshooting/README.md)::/assets/icons/Warning.svg
 * [Getting Started With Eternl](using-eternl/getting-started-with-eternl/README.md)::/assets/icons/Book.svg
