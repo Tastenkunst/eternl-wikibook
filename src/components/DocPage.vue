@@ -460,7 +460,11 @@ function wrapSections(html: string): string {
       <div class="doc-content flex-grow">
         <div v-html="processedDocHtmlParts.before"></div>
 
-        <NavGrid v-if="navigationItems.length > 0" :items="navigationItems" />
+        <NavGrid
+          v-if="navigationItems.length > 0"
+          :items="navigationItems"
+          :show-section-heading="doc.html.includes('[[child-nav]]')"
+        />
 
         <div v-html="processedDocHtmlParts.after"></div>
 

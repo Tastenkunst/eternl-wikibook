@@ -1,5 +1,7 @@
 <template>
-  <div class="child-nav-grid">
+  <section :class="{ 'child-nav-section': showSectionHeading }" :aria-label="showSectionHeading ? 'In this section' : undefined">
+    <h2 v-if="showSectionHeading" class="child-nav-heading"><span>In this section</span></h2>
+    <div class="child-nav-grid">
     <template v-for="item in items" :key="item.routePath">
 
       <a
@@ -36,7 +38,8 @@
       </router-link>
 
     </template>
-  </div>
+    </div>
+  </section>
 </template>
 
 <script setup lang="ts">
@@ -45,16 +48,43 @@ import { type NavItem }       from '@/lib/content';
 
 defineProps<{
   items: NavItem[]
+  showSectionHeading?: boolean
 }>();
 
 </script>
 
 <style scoped>
+.child-nav-section {
+  margin: 2rem 0;
+}
+
+.child-nav-heading {
+  margin: 0 0 0.75rem;
+  padding-bottom: 0.25rem;
+  border-bottom: 1px solid color-mix(in srgb, var(--color-border) 70%, transparent);
+  color: color-mix(in srgb, var(--color-text) 50%, var(--color-border));
+  font-size: 0.75rem;
+  font-weight: 400;
+  line-height: 1rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+}
+
+.child-nav-heading span {
+  display: inline-block;
+  padding-top: 0.25rem;
+  border-top: 1px solid color-mix(in srgb, var(--color-border) 70%, transparent);
+}
+
 .child-nav-grid {
   display: grid;
   grid-template-columns: 1fr;
   gap: 1rem;
   margin: 2rem 0;
+}
+
+.child-nav-section .child-nav-grid {
+  margin: 0;
 }
 
 @media (min-width: 640px) {
