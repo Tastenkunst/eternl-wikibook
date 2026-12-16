@@ -45,6 +45,9 @@
       * [Staking in Eternl](using-eternl/staking/staking-in-eternl.md)
       * [Stake Pool Rating](using-eternl/staking/stake-pool-rating.md)
     * [Governance](using-eternl/governance.md)::/assets/icons/Voting.svg
+      * [DRep](using-eternl/governance/drep.md)
+      * [Governance Proposals](using-eternl/governance/governance-proposals.md)
+      * [Information](using-eternl/governance/information.md)
     * [Multi-Sig](using-eternl/multi-sig.md)::/assets/icons/MultiSigGradient.svg
     * [Using the DApp Browser](using-eternl/using-the-dapp-browser.md)::/assets/icons/Globe.svg
     * [Eternl Analytics](using-eternl/eternl-analytics/README.md)::/assets/hugeicons/IconAnalyticsUp.svg
