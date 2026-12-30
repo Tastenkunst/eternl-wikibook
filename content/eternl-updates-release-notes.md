@@ -6,7 +6,39 @@
 **14 December 2026:** All Eternl Pro features are free for everyone, on v2.3.4.3 or later. See [Eternl Pro](/welcome-to-eternl-v2/eternl-pro.md).
 :::
 
-## v2.3.5.0 {open}
+## v2.4.3.4 {open}
+
+Released – 23.12.2026
+(Changes since v2.3.5.0)
+
+### Summary
+
+- QuantumDingo testnet support, improved mobile experience, enhanced governance signing, and improvements to portfolio, token charts, and MonsterSwap order tracking.
+
+### Fixes and improvements
+
+- Added support for QuantumDingo testnet, adding to DijkstraNet and Musashi (latest respin).
+- See which **dApp** is asking you to sign on your phone.
+- Review **governance proposals** and vote delegation before signing.
+- On Android and iOS, explorer links and other external websites open in the device browser. Switching back keeps your place in Eternl. Sites opened from the dApp Browser stay there.
+- Jump straight to a page in **transaction history** on your phone.
+- **Token charts** keep your zoom when prices refresh.
+- **Portfolio** clears the previous account’s balances when you switch accounts.
+- Track **MonsterSwap orders** separately when you place several at once.
+- Try **QuantumDingo** in the web beta’s Cardano testnet list.
+- Added more smart contract badges.
+- This update requires **iOS 16 or iPadOS 16** or later.
+
+### Deployment status
+
+> - ✓ available - eternl.io
+> - ✓ available - beta.eternl.io
+> - ✓ available - Eternl Extension
+> - ✓ available - Eternl Beta
+> - ✓ available - Android app
+> - ⏳ submitted - iOS app
+
+## v2.3.5.0
 
 Released — 07.12.2026  
 (Changes since v2.3.4.6)
